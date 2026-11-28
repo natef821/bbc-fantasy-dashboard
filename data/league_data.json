@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:55:28.267228Z",
+  "lastUpdated": "2026-11-28T23:14:40.002232Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -7,6 +7,120 @@
   "seasonStats": {},
   "transactions": [
     {
+      "displayDate": 1795885200000,
+      "teamId": "10250",
+      "id": "5ghxk6ysmx0yjmx3",
+      "seq": 141548,
+      "desc": "Canning signed a one-year, $3.25 million contract with the Cardinals on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Griffin Canning",
+        "posShortNames": "SP",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eek_96_10.png",
+        "scorerId": "04eek",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10060",
+      "id": "j0n9tu36mx0yjmuj",
+      "seq": 141547,
+      "desc": "Martinez signed a two-year, $44 million contract with the White Sox on Saturday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Nick Martinez",
+        "posShortNames": "SP,RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02c4q_96_8.png",
+        "scorerId": "02c4q",
+        "posIds": [
+          "015",
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10150",
+      "id": "sfoljxu7mx0u803y",
+      "seq": 141546,
+      "desc": "Dubon signed a three-year, $30 million contract with Atlanta on Saturday.",
+      "player": {
+        "name": "Mauricio Dubon",
+        "posShortNames": "LF,2B,3B,SS",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aqw_96_12.png",
+        "scorerId": "03aqw",
+        "posIds": [
+          "009",
+          "003",
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10010",
+      "id": "us1u0h95mx0s7qq4",
+      "seq": 141545,
+      "desc": "The Orioles designated Nett for assignment Saturday, Andy Kostka of TheBanner.com reports.",
+      "player": {
+        "name": "Braden Nett",
+        "posShortNames": "SP",
+        "teamShortName": "BAL",
+        "teamName": "Baltimore Orioles",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066a6_96_1.png",
+        "scorerId": "066a6",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10150",
+      "id": "73smwae8mx0s7qnh",
+      "seq": 141544,
+      "desc": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports.",
+      "player": {
+        "name": "Tyler Mahle",
+        "posShortNames": "SP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0312g_96_14.png",
+        "scorerId": "0312g",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
       "displayDate": 1795798800000,
       "teamId": "10030",
       "id": "69qrxlgemwzyyx6e",
@@ -132,27 +246,6 @@
     },
     {
       "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
       "teamId": "10240",
       "id": "svuvttinmwziqzq9",
       "seq": 141536,
@@ -168,6 +261,27 @@
           "002",
           "003",
           "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795798800000,
+      "teamId": "10260",
+      "id": "eyxxn79jmwziqzlt",
+      "seq": 141536,
+      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
+      "player": {
+        "name": "Henry Davis",
+        "posShortNames": "C",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
+        "scorerId": "05oxc",
+        "posIds": [
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -228,8 +342,8 @@
       "player": {
         "name": "Kevin Ginkel",
         "posShortNames": "RP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
         "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dpg_96_9.png",
         "scorerId": "03dpg",
         "posIds": [
@@ -570,126 +684,125 @@
         "rookie": false,
         "minorsEligible": false,
         "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10050",
-      "id": "3odn28pemwv3su77",
-      "seq": 141517,
-      "desc": "The Blue Jays and Taira agreed to a five-year, $80 million contract Tuesday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Kaima Taira",
-        "posShortNames": "RP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "06ag9",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10080",
-      "id": "h72alvhjmwv2gdr8",
-      "seq": 141516,
-      "desc": "The Tigers and Kim agreed to a one-year, $5 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Ha-seong Kim",
-        "posShortNames": "SS",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ajg_96_10.png",
-        "scorerId": "05ajg",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10010",
-      "id": "naluolesmwuy4q6w",
-      "seq": 141515,
-      "desc": "The Orioles and Peralta agreed to a five-year, $125 million contract Tuesday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Freddy Peralta",
-        "posShortNames": "SP",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dc4_96_12.png",
-        "scorerId": "03dc4",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10070",
-      "id": "4j8kv0pgmwuy4q5a",
-      "seq": 141514,
-      "desc": "The Guardians and Bubic agreed to a one-year, $17.5 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Kris Bubic",
-        "posShortNames": "SP",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pmb_96_9.png",
-        "scorerId": "04pmb",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10200",
-      "id": "4p31dm9umwuy4q2n",
-      "seq": 141513,
-      "desc": "The Cubs and Sato agreed to a six-year, $120 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Teruaki Sato",
-        "posShortNames": "3B",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "",
-        "scorerId": "06hj6",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
       }
     }
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1795885200000,
+      "teamId": "10250",
+      "id": "5ghxk6ysmx0yjmx3",
+      "seq": 141548,
+      "desc": "Canning signed a one-year, $3.25 million contract with the Cardinals on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Griffin Canning",
+        "posShortNames": "SP",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eek_96_10.png",
+        "scorerId": "04eek",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10060",
+      "id": "j0n9tu36mx0yjmuj",
+      "seq": 141547,
+      "desc": "Martinez signed a two-year, $44 million contract with the White Sox on Saturday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Nick Martinez",
+        "posShortNames": "SP,RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02c4q_96_8.png",
+        "scorerId": "02c4q",
+        "posIds": [
+          "015",
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10150",
+      "id": "sfoljxu7mx0u803y",
+      "seq": 141546,
+      "desc": "Dubon signed a three-year, $30 million contract with Atlanta on Saturday.",
+      "player": {
+        "name": "Mauricio Dubon",
+        "posShortNames": "LF,2B,3B,SS",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aqw_96_12.png",
+        "scorerId": "03aqw",
+        "posIds": [
+          "009",
+          "003",
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10010",
+      "id": "us1u0h95mx0s7qq4",
+      "seq": 141545,
+      "desc": "The Orioles designated Nett for assignment Saturday, Andy Kostka of TheBanner.com reports.",
+      "player": {
+        "name": "Braden Nett",
+        "posShortNames": "SP",
+        "teamShortName": "BAL",
+        "teamName": "Baltimore Orioles",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066a6_96_1.png",
+        "scorerId": "066a6",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10150",
+      "id": "73smwae8mx0s7qnh",
+      "seq": 141544,
+      "desc": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports.",
+      "player": {
+        "name": "Tyler Mahle",
+        "posShortNames": "SP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0312g_96_14.png",
+        "scorerId": "0312g",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
       "displayDate": 1795798800000,
       "teamId": "10030",
       "id": "69qrxlgemwzyyx6e",
@@ -815,27 +928,6 @@
     },
     {
       "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
       "teamId": "10240",
       "id": "svuvttinmwziqzq9",
       "seq": 141536,
@@ -851,6 +943,27 @@
           "002",
           "003",
           "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795798800000,
+      "teamId": "10260",
+      "id": "eyxxn79jmwziqzlt",
+      "seq": 141536,
+      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
+      "player": {
+        "name": "Henry Davis",
+        "posShortNames": "C",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
+        "scorerId": "05oxc",
+        "posIds": [
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -911,8 +1024,8 @@
       "player": {
         "name": "Kevin Ginkel",
         "posShortNames": "RP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
         "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dpg_96_9.png",
         "scorerId": "03dpg",
         "posIds": [
@@ -1253,121 +1366,6 @@
         "rookie": false,
         "minorsEligible": false,
         "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10050",
-      "id": "3odn28pemwv3su77",
-      "seq": 141517,
-      "desc": "The Blue Jays and Taira agreed to a five-year, $80 million contract Tuesday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Kaima Taira",
-        "posShortNames": "RP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "06ag9",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10080",
-      "id": "h72alvhjmwv2gdr8",
-      "seq": 141516,
-      "desc": "The Tigers and Kim agreed to a one-year, $5 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Ha-seong Kim",
-        "posShortNames": "SS",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ajg_96_10.png",
-        "scorerId": "05ajg",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10010",
-      "id": "naluolesmwuy4q6w",
-      "seq": 141515,
-      "desc": "The Orioles and Peralta agreed to a five-year, $125 million contract Tuesday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Freddy Peralta",
-        "posShortNames": "SP",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dc4_96_12.png",
-        "scorerId": "03dc4",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10070",
-      "id": "4j8kv0pgmwuy4q5a",
-      "seq": 141514,
-      "desc": "The Guardians and Bubic agreed to a one-year, $17.5 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Kris Bubic",
-        "posShortNames": "SP",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pmb_96_9.png",
-        "scorerId": "04pmb",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10200",
-      "id": "4p31dm9umwuy4q2n",
-      "seq": 141513,
-      "desc": "The Cubs and Sato agreed to a six-year, $120 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Teruaki Sato",
-        "posShortNames": "3B",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "",
-        "scorerId": "06hj6",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
       }
     }
   ],
