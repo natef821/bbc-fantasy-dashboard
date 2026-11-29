@@ -1,11 +1,32 @@
 {
-  "lastUpdated": "2026-11-29T05:07:05.557349Z",
+  "lastUpdated": "2026-11-29T14:54:07.324904Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10100",
+      "id": "ucpqn415mx1fu7gf",
+      "seq": 141555,
+      "desc": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Edmundo Sosa",
+        "posShortNames": "LF",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zpf_96_13.png",
+        "scorerId": "02zpf",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
     {
       "displayDate": 1795885200000,
       "teamId": "10100",
@@ -656,27 +677,6 @@
         "scorerId": "01t9q",
         "posIds": [
           "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "pncdjeuimwwnt0fk",
-      "seq": 141524,
-      "desc": "The Padres and Romero agreed to a contract Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "JoJo Romero",
-        "posShortNames": "RP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rj_96_9.png",
-        "scorerId": "041rj",
-        "posIds": [
-          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -688,6 +688,27 @@
     {
       "displayDate": 1795885200000,
       "teamId": "10100",
+      "id": "ucpqn415mx1fu7gf",
+      "seq": 141555,
+      "desc": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Edmundo Sosa",
+        "posShortNames": "LF",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zpf_96_13.png",
+        "scorerId": "02zpf",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10100",
       "id": "21ncbfzemx1bij0h",
       "seq": 141554,
       "desc": "The Mets signed Canterino (shoulder) to a minor-league contract Saturday, Aaron Gleeman of AaronGleeman.com reports.",
@@ -1335,27 +1356,6 @@
         "scorerId": "01t9q",
         "posIds": [
           "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "pncdjeuimwwnt0fk",
-      "seq": 141524,
-      "desc": "The Padres and Romero agreed to a contract Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "JoJo Romero",
-        "posShortNames": "RP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rj_96_9.png",
-        "scorerId": "041rj",
-        "posIds": [
-          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
