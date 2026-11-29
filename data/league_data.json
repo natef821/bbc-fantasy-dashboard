@@ -1,11 +1,144 @@
 {
-  "lastUpdated": "2026-11-28T23:14:40.002232Z",
+  "lastUpdated": "2026-11-29T05:07:05.557349Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10100",
+      "id": "21ncbfzemx1bij0h",
+      "seq": 141554,
+      "desc": "The Mets signed Canterino (shoulder) to a minor-league contract Saturday, Aaron Gleeman of AaronGleeman.com reports.",
+      "player": {
+        "name": "Matt Canterino",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0511v_96_2.png",
+        "scorerId": "0511v",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10010",
+      "id": "3hvme7v3mx176uyx",
+      "seq": 141553,
+      "desc": "The Mets signed Taveras to a minor-league contract Saturday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Leody Taveras",
+        "posShortNames": "CF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pzo_96_8.png",
+        "scorerId": "03pzo",
+        "posIds": [
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10070",
+      "id": "7y5ej7wxmx12v96n",
+      "seq": 141552,
+      "desc": "The Guardians designated Tena for assignment Saturday.",
+      "player": {
+        "name": "Jose Tena",
+        "posShortNames": "DH,2B,LF",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
+        "scorerId": "04sxv",
+        "posIds": [
+          "013",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10170",
+      "id": "bg5ixjammx12v94p",
+      "seq": 141551,
+      "desc": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Carson Benge",
+        "posShortNames": "RF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06aly_96_2.png",
+        "scorerId": "06aly",
+        "posIds": [
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10170",
+      "id": "whkojgotmx12v93a",
+      "seq": 141550,
+      "desc": "Vesia signed a three-year, $39 million contract with the Mets on Saturday, Will Sammon of The Athletic reports.",
+      "player": {
+        "name": "Alex Vesia",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q05_96_9.png",
+        "scorerId": "04q05",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10050",
+      "id": "x1r1031fmx12v90o",
+      "seq": 141549,
+      "desc": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Adrian Morejon",
+        "posShortNames": "RP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs043ia_96_9.png",
+        "scorerId": "043ia",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
     {
       "displayDate": 1795885200000,
       "teamId": "10250",
@@ -246,6 +379,27 @@
     },
     {
       "displayDate": 1795798800000,
+      "teamId": "10260",
+      "id": "eyxxn79jmwziqzlt",
+      "seq": 141536,
+      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
+      "player": {
+        "name": "Henry Davis",
+        "posShortNames": "C",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
+        "scorerId": "05oxc",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795798800000,
       "teamId": "10240",
       "id": "svuvttinmwziqzq9",
       "seq": 141536,
@@ -261,27 +415,6 @@
           "002",
           "003",
           "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -544,142 +677,6 @@
         "scorerId": "041rj",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "uxp3obp3mwwjhcp5",
-      "seq": 141523,
-      "desc": "The Brewers designated Black for assignment Wednesday.",
-      "player": {
-        "name": "Tyler Black",
-        "posShortNames": "DH",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05u2u_96_1.png",
-        "scorerId": "05u2u",
-        "posIds": [
-          "013"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "fdwgyd7qmwwjhcnh",
-      "seq": 141522,
-      "desc": "The Brewers re-signed Senzatela to a one-year contract Wednesday.",
-      "player": {
-        "name": "Antonio Senzatela",
-        "posShortNames": "RP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zoa_96_15.png",
-        "scorerId": "02zoa",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10090",
-      "id": "24atfgz3mwwc0u8m",
-      "seq": 141521,
-      "desc": "The Royals and Bohm agreed to a two-year, $20 million contract Wednesday, Jon Morosi of MLB Network reports",
-      "player": {
-        "name": "Alec Bohm",
-        "posShortNames": "3B",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mn5_96_9.png",
-        "scorerId": "04mn5",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10150",
-      "id": "1o6wytd0mwvl3ewl",
-      "seq": 141520,
-      "desc": "Santana signed a minor-league contract with the Mariners on Tuesday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Carlos Santana",
-        "posShortNames": "1B",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01cfr_96_15.png",
-        "scorerId": "01cfr",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10210",
-      "id": "lk6evukqmwvl3eu3",
-      "seq": 141519,
-      "desc": "Stephenson signed a three-year, $30 million contract with the Reds on Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Tyler Stephenson",
-        "posShortNames": "C",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pix_96_10.png",
-        "scorerId": "03pix",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10060",
-      "id": "boyuhoofmwvcg2n4",
-      "seq": 141518,
-      "desc": "Taylor signed a two-year, $17 million contract with the White Sox on Tuesday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Tyrone Taylor",
-        "posShortNames": "LF",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mx2_96_10.png",
-        "scorerId": "02mx2",
-        "posIds": [
-          "009"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -690,6 +687,139 @@
   "mlbTransactions": [
     {
       "displayDate": 1795885200000,
+      "teamId": "10100",
+      "id": "21ncbfzemx1bij0h",
+      "seq": 141554,
+      "desc": "The Mets signed Canterino (shoulder) to a minor-league contract Saturday, Aaron Gleeman of AaronGleeman.com reports.",
+      "player": {
+        "name": "Matt Canterino",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0511v_96_2.png",
+        "scorerId": "0511v",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10010",
+      "id": "3hvme7v3mx176uyx",
+      "seq": 141553,
+      "desc": "The Mets signed Taveras to a minor-league contract Saturday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Leody Taveras",
+        "posShortNames": "CF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pzo_96_8.png",
+        "scorerId": "03pzo",
+        "posIds": [
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10070",
+      "id": "7y5ej7wxmx12v96n",
+      "seq": 141552,
+      "desc": "The Guardians designated Tena for assignment Saturday.",
+      "player": {
+        "name": "Jose Tena",
+        "posShortNames": "DH,2B,LF",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
+        "scorerId": "04sxv",
+        "posIds": [
+          "013",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10170",
+      "id": "bg5ixjammx12v94p",
+      "seq": 141551,
+      "desc": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Carson Benge",
+        "posShortNames": "RF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06aly_96_2.png",
+        "scorerId": "06aly",
+        "posIds": [
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10170",
+      "id": "whkojgotmx12v93a",
+      "seq": 141550,
+      "desc": "Vesia signed a three-year, $39 million contract with the Mets on Saturday, Will Sammon of The Athletic reports.",
+      "player": {
+        "name": "Alex Vesia",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q05_96_9.png",
+        "scorerId": "04q05",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
+      "teamId": "10050",
+      "id": "x1r1031fmx12v90o",
+      "seq": 141549,
+      "desc": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Adrian Morejon",
+        "posShortNames": "RP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs043ia_96_9.png",
+        "scorerId": "043ia",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795885200000,
       "teamId": "10250",
       "id": "5ghxk6ysmx0yjmx3",
       "seq": 141548,
@@ -928,6 +1058,27 @@
     },
     {
       "displayDate": 1795798800000,
+      "teamId": "10260",
+      "id": "eyxxn79jmwziqzlt",
+      "seq": 141536,
+      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
+      "player": {
+        "name": "Henry Davis",
+        "posShortNames": "C",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
+        "scorerId": "05oxc",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795798800000,
       "teamId": "10240",
       "id": "svuvttinmwziqzq9",
       "seq": 141536,
@@ -943,27 +1094,6 @@
           "002",
           "003",
           "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1226,142 +1356,6 @@
         "scorerId": "041rj",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "uxp3obp3mwwjhcp5",
-      "seq": 141523,
-      "desc": "The Brewers designated Black for assignment Wednesday.",
-      "player": {
-        "name": "Tyler Black",
-        "posShortNames": "DH",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05u2u_96_1.png",
-        "scorerId": "05u2u",
-        "posIds": [
-          "013"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10230",
-      "id": "fdwgyd7qmwwjhcnh",
-      "seq": 141522,
-      "desc": "The Brewers re-signed Senzatela to a one-year contract Wednesday.",
-      "player": {
-        "name": "Antonio Senzatela",
-        "posShortNames": "RP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zoa_96_15.png",
-        "scorerId": "02zoa",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10090",
-      "id": "24atfgz3mwwc0u8m",
-      "seq": 141521,
-      "desc": "The Royals and Bohm agreed to a two-year, $20 million contract Wednesday, Jon Morosi of MLB Network reports",
-      "player": {
-        "name": "Alec Bohm",
-        "posShortNames": "3B",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mn5_96_9.png",
-        "scorerId": "04mn5",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10150",
-      "id": "1o6wytd0mwvl3ewl",
-      "seq": 141520,
-      "desc": "Santana signed a minor-league contract with the Mariners on Tuesday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Carlos Santana",
-        "posShortNames": "1B",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01cfr_96_15.png",
-        "scorerId": "01cfr",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10210",
-      "id": "lk6evukqmwvl3eu3",
-      "seq": 141519,
-      "desc": "Stephenson signed a three-year, $30 million contract with the Reds on Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Tyler Stephenson",
-        "posShortNames": "C",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pix_96_10.png",
-        "scorerId": "03pix",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795539600000,
-      "teamId": "10060",
-      "id": "boyuhoofmwvcg2n4",
-      "seq": 141518,
-      "desc": "Taylor signed a two-year, $17 million contract with the White Sox on Tuesday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Tyrone Taylor",
-        "posShortNames": "LF",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mx2_96_10.png",
-        "scorerId": "02mx2",
-        "posIds": [
-          "009"
         ],
         "rookie": false,
         "minorsEligible": false,
