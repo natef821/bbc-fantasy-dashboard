@@ -1,11 +1,222 @@
 {
-  "lastUpdated": "2026-11-29T14:54:07.324904Z",
+  "lastUpdated": "2026-11-29T23:37:19.801666Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "beks5nhumx292i09",
+      "seq": 141565,
+      "desc": "The Rockies designated Criswell for assignment Sunday.",
+      "player": {
+        "name": "Jeff Criswell",
+        "posShortNames": "SP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
+        "scorerId": "05gx2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
+            "typeId": "2"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10050",
+      "id": "tjcbtdukmx292hy9",
+      "seq": 141564,
+      "desc": "The Blue Jays designated Ross for assignment Sunday, Mitch Bannon of The Athletic reports.",
+      "player": {
+        "name": "Shawn Ross",
+        "posShortNames": "C",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "",
+        "scorerId": "068xz",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "370pbn6umx292hwf",
+      "seq": 141563,
+      "desc": "Herget agreed to a one-year, $1.5 million contract with the Reds on Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Jimmy Herget",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qln_96_13.png",
+        "scorerId": "03qln",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10040",
+      "id": "1stt626pmx292htv",
+      "seq": 141562,
+      "desc": "Mullins agreed to a one-year, $3.75 million contract with the Rangers on Sunday, Ken Rosenthal of The Athletic reports.",
+      "player": {
+        "name": "Cedric Mullins",
+        "posShortNames": "CF",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qr0_96_12.png",
+        "scorerId": "03qr0",
+        "posIds": [
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10070",
+      "id": "6sxkd83hmx24qtxm",
+      "seq": 141561,
+      "desc": "Brogdon agreed to a minor-league contract with the Tigers on Sunday, Evan Woodbery of MLive.com reports.",
+      "player": {
+        "name": "Connor Brogdon",
+        "posShortNames": "RP",
+        "teamShortName": "DET",
+        "teamName": "Detroit Tigers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ek8_96_7.png",
+        "scorerId": "04ek8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10210",
+      "id": "basvqnalmx24qtu9",
+      "seq": 141559,
+      "desc": "De Los Santos agreed to a one-year, $2.6 million contract with the Reds on Sunday, which includes a club option for 2028, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Enyel De Los Santos",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03y4y_96_9.png",
+        "scorerId": "03y4y",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10130",
+      "id": "r19bzfz0mx24qtri",
+      "seq": 141558,
+      "desc": "Ibanez agreed to a minor-league contract with Atlanta on Sunday that includes an invitation to big-league spring training, Francys Romero of BeisbolFR.com reports.",
+      "player": {
+        "name": "Andy Ibanez",
+        "posShortNames": "3B,2B",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mm4_96_11.png",
+        "scorerId": "03mm4",
+        "posIds": [
+          "004",
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10130",
+      "id": "700mdmhzmx20f7vx",
+      "seq": 141557,
+      "desc": "Raley agreed to a one-year contract with the Rangers on Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Luke Raley",
+        "posShortNames": "RF,1B",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041ts_96_10.png",
+        "scorerId": "041ts",
+        "posIds": [
+          "011",
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10140",
+      "id": "qk5eklkvmx1z0ao3",
+      "seq": 141556,
+      "desc": "Imanaga agreed to a three-year, $51 million contract with the Rangers on Sunday, Patrick Mooney of The Athletic reports.",
+      "player": {
+        "name": "Shota Imanaga",
+        "posShortNames": "SP",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ge9_96_3.png",
+        "scorerId": "05ge9",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
     {
       "displayDate": 1795885200000,
       "teamId": "10100",
@@ -481,202 +692,6 @@
           "002",
           "003",
           "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10100",
-      "id": "v3gnb2b6mwx0rzyf",
-      "seq": 141533,
-      "desc": "Ginkel signed a two-year, $18 million contract with the Twins on Wednesday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Kevin Ginkel",
-        "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dpg_96_9.png",
-        "scorerId": "03dpg",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10020",
-      "id": "98tpxxgemwwwgc4n",
-      "seq": 141532,
-      "desc": "Sandoval signed a three-year, $42 million contract with the Rockies on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Patrick Sandoval",
-        "posShortNames": "SP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qpi_96_9.png",
-        "scorerId": "03qpi",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10010",
-      "id": "pjfw0cb9mwwwgc33",
-      "seq": 141531,
-      "desc": "Robert signed a one-year, $12 million contract with the Orioles on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Luis Robert Jr.",
-        "posShortNames": "CF",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs047l7_96_10.png",
-        "scorerId": "047l7",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10270",
-      "id": "cd53v3yjmwwwgc19",
-      "seq": 141530,
-      "desc": "Peterson signed a two-year, $32 million contract with the Rockies on Wednesday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "David Peterson",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04g1x_96_10.png",
-        "scorerId": "04g1x",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10080",
-      "id": "ze8svmyjmwwwgbyq",
-      "seq": 141529,
-      "desc": "Gausman signed a one-year, $25 million contract with the Tigers on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Kevin Gausman",
-        "posShortNames": "SP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02hi7_96_17.png",
-        "scorerId": "02hi7",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10070",
-      "id": "2mi98y8pmwws4o25",
-      "seq": 141528,
-      "desc": "Griffin signed a three-year, $48 million contract with the Guardians on Wednesday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Foster Griffin",
-        "posShortNames": "SP,RP",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03caf_96_6.png",
-        "scorerId": "03caf",
-        "posIds": [
-          "015",
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10170",
-      "id": "6u3xxxv4mwws4o0p",
-      "seq": 141527,
-      "desc": "The Mets designated Tur for assignment Wednesday.",
-      "player": {
-        "name": "Yunior Tur",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06jbm_96_1.png",
-        "scorerId": "06jbm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10170",
-      "id": "6yk32t3wmwws4nyy",
-      "seq": 141526,
-      "desc": "The Mets designated Anderson for assignment Wednesday.",
-      "player": {
-        "name": "Jack Anderson",
-        "posShortNames": "RP,SP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "",
-        "scorerId": "060uk",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10160",
-      "id": "ljbt03c2mwws4nwi",
-      "seq": 141525,
-      "desc": "Sanchez signed a one-year, $6.5 million contract with the Marlins on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Gary Sanchez",
-        "posShortNames": "C",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01t9q_96_15.png",
-        "scorerId": "01t9q",
-        "posIds": [
-          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -686,6 +701,217 @@
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "beks5nhumx292i09",
+      "seq": 141565,
+      "desc": "The Rockies designated Criswell for assignment Sunday.",
+      "player": {
+        "name": "Jeff Criswell",
+        "posShortNames": "SP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
+        "scorerId": "05gx2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
+            "typeId": "2"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10050",
+      "id": "tjcbtdukmx292hy9",
+      "seq": 141564,
+      "desc": "The Blue Jays designated Ross for assignment Sunday, Mitch Bannon of The Athletic reports.",
+      "player": {
+        "name": "Shawn Ross",
+        "posShortNames": "C",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "",
+        "scorerId": "068xz",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "370pbn6umx292hwf",
+      "seq": 141563,
+      "desc": "Herget agreed to a one-year, $1.5 million contract with the Reds on Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Jimmy Herget",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qln_96_13.png",
+        "scorerId": "03qln",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10040",
+      "id": "1stt626pmx292htv",
+      "seq": 141562,
+      "desc": "Mullins agreed to a one-year, $3.75 million contract with the Rangers on Sunday, Ken Rosenthal of The Athletic reports.",
+      "player": {
+        "name": "Cedric Mullins",
+        "posShortNames": "CF",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qr0_96_12.png",
+        "scorerId": "03qr0",
+        "posIds": [
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10070",
+      "id": "6sxkd83hmx24qtxm",
+      "seq": 141561,
+      "desc": "Brogdon agreed to a minor-league contract with the Tigers on Sunday, Evan Woodbery of MLive.com reports.",
+      "player": {
+        "name": "Connor Brogdon",
+        "posShortNames": "RP",
+        "teamShortName": "DET",
+        "teamName": "Detroit Tigers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ek8_96_7.png",
+        "scorerId": "04ek8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10210",
+      "id": "basvqnalmx24qtu9",
+      "seq": 141559,
+      "desc": "De Los Santos agreed to a one-year, $2.6 million contract with the Reds on Sunday, which includes a club option for 2028, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Enyel De Los Santos",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03y4y_96_9.png",
+        "scorerId": "03y4y",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10130",
+      "id": "r19bzfz0mx24qtri",
+      "seq": 141558,
+      "desc": "Ibanez agreed to a minor-league contract with Atlanta on Sunday that includes an invitation to big-league spring training, Francys Romero of BeisbolFR.com reports.",
+      "player": {
+        "name": "Andy Ibanez",
+        "posShortNames": "3B,2B",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mm4_96_11.png",
+        "scorerId": "03mm4",
+        "posIds": [
+          "004",
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10130",
+      "id": "700mdmhzmx20f7vx",
+      "seq": 141557,
+      "desc": "Raley agreed to a one-year contract with the Rangers on Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Luke Raley",
+        "posShortNames": "RF,1B",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041ts_96_10.png",
+        "scorerId": "041ts",
+        "posIds": [
+          "011",
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10140",
+      "id": "qk5eklkvmx1z0ao3",
+      "seq": 141556,
+      "desc": "Imanaga agreed to a three-year, $51 million contract with the Rangers on Sunday, Patrick Mooney of The Athletic reports.",
+      "player": {
+        "name": "Shota Imanaga",
+        "posShortNames": "SP",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ge9_96_3.png",
+        "scorerId": "05ge9",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
       "displayDate": 1795885200000,
       "teamId": "10100",
       "id": "ucpqn415mx1fu7gf",
@@ -1160,202 +1386,6 @@
           "002",
           "003",
           "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10100",
-      "id": "v3gnb2b6mwx0rzyf",
-      "seq": 141533,
-      "desc": "Ginkel signed a two-year, $18 million contract with the Twins on Wednesday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Kevin Ginkel",
-        "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03dpg_96_9.png",
-        "scorerId": "03dpg",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10020",
-      "id": "98tpxxgemwwwgc4n",
-      "seq": 141532,
-      "desc": "Sandoval signed a three-year, $42 million contract with the Rockies on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Patrick Sandoval",
-        "posShortNames": "SP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qpi_96_9.png",
-        "scorerId": "03qpi",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10010",
-      "id": "pjfw0cb9mwwwgc33",
-      "seq": 141531,
-      "desc": "Robert signed a one-year, $12 million contract with the Orioles on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Luis Robert Jr.",
-        "posShortNames": "CF",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs047l7_96_10.png",
-        "scorerId": "047l7",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10270",
-      "id": "cd53v3yjmwwwgc19",
-      "seq": 141530,
-      "desc": "Peterson signed a two-year, $32 million contract with the Rockies on Wednesday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "David Peterson",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04g1x_96_10.png",
-        "scorerId": "04g1x",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10080",
-      "id": "ze8svmyjmwwwgbyq",
-      "seq": 141529,
-      "desc": "Gausman signed a one-year, $25 million contract with the Tigers on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Kevin Gausman",
-        "posShortNames": "SP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02hi7_96_17.png",
-        "scorerId": "02hi7",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10070",
-      "id": "2mi98y8pmwws4o25",
-      "seq": 141528,
-      "desc": "Griffin signed a three-year, $48 million contract with the Guardians on Wednesday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Foster Griffin",
-        "posShortNames": "SP,RP",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03caf_96_6.png",
-        "scorerId": "03caf",
-        "posIds": [
-          "015",
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10170",
-      "id": "6u3xxxv4mwws4o0p",
-      "seq": 141527,
-      "desc": "The Mets designated Tur for assignment Wednesday.",
-      "player": {
-        "name": "Yunior Tur",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06jbm_96_1.png",
-        "scorerId": "06jbm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10170",
-      "id": "6yk32t3wmwws4nyy",
-      "seq": 141526,
-      "desc": "The Mets designated Anderson for assignment Wednesday.",
-      "player": {
-        "name": "Jack Anderson",
-        "posShortNames": "RP,SP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "",
-        "scorerId": "060uk",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795626000000,
-      "teamId": "10160",
-      "id": "ljbt03c2mwws4nwi",
-      "seq": 141525,
-      "desc": "Sanchez signed a one-year, $6.5 million contract with the Marlins on Wednesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Gary Sanchez",
-        "posShortNames": "C",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01t9q_96_15.png",
-        "scorerId": "01t9q",
-        "posIds": [
-          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
