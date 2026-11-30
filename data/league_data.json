@@ -1,11 +1,213 @@
 {
-  "lastUpdated": "2026-11-29T23:37:19.801666Z",
+  "lastUpdated": "2026-11-30T05:45:05.154646Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "02emib2dmx2qd6h3",
+      "seq": 141574,
+      "desc": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Shane Bieber",
+        "posShortNames": "SP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rf_96_11.png",
+        "scorerId": "041rf",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "t5qmjqw4mx2qd6fj",
+      "seq": 141573,
+      "desc": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Ty France",
+        "posShortNames": "1B",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03whq_96_10.png",
+        "scorerId": "03whq",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10250",
+      "id": "jihidd3cmx2qd6e1",
+      "seq": 141572,
+      "desc": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Alec Burleson",
+        "posShortNames": "1B,LF,RF",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jr0_96_4.png",
+        "scorerId": "05jr0",
+        "posIds": [
+          "002",
+          "009",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "lc2vyqu7mx2qd6cb",
+      "seq": 141571,
+      "desc": "Abreu signed a three-year, $37.5 million contract with the Padres on Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Bryan Abreu",
+        "posShortNames": "RP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04tlv_96_10.png",
+        "scorerId": "04tlv",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "zrgo98limx2qd6a7",
+      "seq": 141570,
+      "desc": "The Padres re-signed King to a four-year, $108 million contract Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Michael King",
+        "posShortNames": "SP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041wv_96_9.png",
+        "scorerId": "041wv",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "pzcnwwvvmx2qd67q",
+      "seq": 141569,
+      "desc": "The Padres and Suzuki agreed to a five-year, $110 million contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Seiya Suzuki",
+        "posShortNames": "RF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04b02_96_5.png",
+        "scorerId": "04b02",
+        "posIds": [
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10050",
+      "id": "llslvlwcmx2m1i3j",
+      "seq": 141568,
+      "desc": "The Blue Jays designated Cairo for assignment Sunday, Keegan Matheson of MLB.com reports.",
+      "player": {
+        "name": "Christian Cairo",
+        "posShortNames": "SS,3B",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "",
+        "scorerId": "0513m",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "ormg7ch3mx2hpu1z",
+      "seq": 141567,
+      "desc": "Atlanta signed Mushinksi to a minor-league contract Sunday, Lindsay Crosby of BravesToday.com reports.",
+      "player": {
+        "name": "Parker Mushinski",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ei3_96_3.png",
+        "scorerId": "04ei3",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10030",
+      "id": "zwjp1ugkmx2hptzg",
+      "seq": 141566,
+      "desc": "Arraez and the Yankees agreed to terms on a three-year, $45 million contract Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Luis Arraez",
+        "posShortNames": "2B",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mew_96_11.png",
+        "scorerId": "03mew",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
     {
       "displayDate": 1795971600000,
       "teamId": "10270",
@@ -479,219 +681,6 @@
         "scorerId": "0312g",
         "posIds": [
           "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10030",
-      "id": "69qrxlgemwzyyx6e",
-      "seq": 141543,
-      "desc": "Yarbrough signed a one-year contract with the Cubs on Friday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Ryan Yarbrough",
-        "posShortNames": "RP,SP",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0314j_96_12.png",
-        "scorerId": "0314j",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10280",
-      "id": "ycbyp31dmwzqbn8y",
-      "seq": 141541,
-      "desc": "Fitzgerald signed a one-year, major-league contract with the Twins on Friday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Ryan Fitzgerald",
-        "posShortNames": "3B,1B,LF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uo0_96_2.png",
-        "scorerId": "05uo0",
-        "posIds": [
-          "004",
-          "002",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10270",
-      "id": "ovce97p5mwzqbn6g",
-      "seq": 141540,
-      "desc": "The Rockies designated Harris for assignment Friday.",
-      "player": {
-        "name": "Hayden Harris",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
-        "scorerId": "0664g",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10080",
-      "id": "46s7ikp0mwzm00xj",
-      "seq": 141539,
-      "desc": "The Tigers designated Cheng for assignment Friday, Chris McCosky of The Detroit News reports.",
-      "player": {
-        "name": "Tsung-Che Cheng",
-        "posShortNames": "SS,2B",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y34_96_2.png",
-        "scorerId": "05y34",
-        "posIds": [
-          "005",
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10080",
-      "id": "rg0671wbmwzm00vo",
-      "seq": 141538,
-      "desc": "The Tigers designated Brieske for assignment Friday, Chris McCosky of The Detroit News reports.",
-      "player": {
-        "name": "Beau Brieske",
-        "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05t6u_96_5.png",
-        "scorerId": "05t6u",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10240",
-      "id": "svuvttinmwziqzq9",
-      "seq": 141536,
-      "desc": "The Arizona Diamondbacks traded 1B Tim Tawa to the Pittsburgh Pirates.",
-      "player": {
-        "name": "Tim Tawa",
-        "posShortNames": "1B,2B,LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y4m_96_2.png",
-        "scorerId": "05y4m",
-        "posIds": [
-          "002",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10030",
-      "id": "2c1ouifgmwzhoewu",
-      "seq": 141535,
-      "desc": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $1.5 million buyout) for 2028.",
-      "player": {
-        "name": "Jazz Chisholm Jr.",
-        "posShortNames": "2B,3B",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs045qo_96_10.png",
-        "scorerId": "045qo",
-        "posIds": [
-          "003",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "bh1ns4zimwzdcqaz",
-      "seq": 141534,
-      "desc": "The Pirates acquired Tawa from the Diamondbacks on Friday in exchange for Henry Davis, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Tim Tawa",
-        "posShortNames": "1B,2B,LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y4m_96_2.png",
-        "scorerId": "05y4m",
-        "posIds": [
-          "002",
-          "003",
-          "009"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -702,6 +691,208 @@
   "mlbTransactions": [
     {
       "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "02emib2dmx2qd6h3",
+      "seq": 141574,
+      "desc": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Shane Bieber",
+        "posShortNames": "SP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rf_96_11.png",
+        "scorerId": "041rf",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "t5qmjqw4mx2qd6fj",
+      "seq": 141573,
+      "desc": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Ty France",
+        "posShortNames": "1B",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03whq_96_10.png",
+        "scorerId": "03whq",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10250",
+      "id": "jihidd3cmx2qd6e1",
+      "seq": 141572,
+      "desc": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Alec Burleson",
+        "posShortNames": "1B,LF,RF",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jr0_96_4.png",
+        "scorerId": "05jr0",
+        "posIds": [
+          "002",
+          "009",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "lc2vyqu7mx2qd6cb",
+      "seq": 141571,
+      "desc": "Abreu signed a three-year, $37.5 million contract with the Padres on Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Bryan Abreu",
+        "posShortNames": "RP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04tlv_96_10.png",
+        "scorerId": "04tlv",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "zrgo98limx2qd6a7",
+      "seq": 141570,
+      "desc": "The Padres re-signed King to a four-year, $108 million contract Sunday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Michael King",
+        "posShortNames": "SP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041wv_96_9.png",
+        "scorerId": "041wv",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10290",
+      "id": "pzcnwwvvmx2qd67q",
+      "seq": 141569,
+      "desc": "The Padres and Suzuki agreed to a five-year, $110 million contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Seiya Suzuki",
+        "posShortNames": "RF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04b02_96_5.png",
+        "scorerId": "04b02",
+        "posIds": [
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10050",
+      "id": "llslvlwcmx2m1i3j",
+      "seq": 141568,
+      "desc": "The Blue Jays designated Cairo for assignment Sunday, Keegan Matheson of MLB.com reports.",
+      "player": {
+        "name": "Christian Cairo",
+        "posShortNames": "SS,3B",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "",
+        "scorerId": "0513m",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10270",
+      "id": "ormg7ch3mx2hpu1z",
+      "seq": 141567,
+      "desc": "Atlanta signed Mushinksi to a minor-league contract Sunday, Lindsay Crosby of BravesToday.com reports.",
+      "player": {
+        "name": "Parker Mushinski",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ei3_96_3.png",
+        "scorerId": "04ei3",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10030",
+      "id": "zwjp1ugkmx2hptzg",
+      "seq": 141566,
+      "desc": "Arraez and the Yankees agreed to terms on a three-year, $45 million contract Sunday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "Luis Arraez",
+        "posShortNames": "2B",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mew_96_11.png",
+        "scorerId": "03mew",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
       "teamId": "10270",
       "id": "beks5nhumx292i09",
       "seq": 141565,
@@ -1173,219 +1364,6 @@
         "scorerId": "0312g",
         "posIds": [
           "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10030",
-      "id": "69qrxlgemwzyyx6e",
-      "seq": 141543,
-      "desc": "Yarbrough signed a one-year contract with the Cubs on Friday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Ryan Yarbrough",
-        "posShortNames": "RP,SP",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0314j_96_12.png",
-        "scorerId": "0314j",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10280",
-      "id": "ycbyp31dmwzqbn8y",
-      "seq": 141541,
-      "desc": "Fitzgerald signed a one-year, major-league contract with the Twins on Friday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Ryan Fitzgerald",
-        "posShortNames": "3B,1B,LF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uo0_96_2.png",
-        "scorerId": "05uo0",
-        "posIds": [
-          "004",
-          "002",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10270",
-      "id": "ovce97p5mwzqbn6g",
-      "seq": 141540,
-      "desc": "The Rockies designated Harris for assignment Friday.",
-      "player": {
-        "name": "Hayden Harris",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
-        "scorerId": "0664g",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10080",
-      "id": "46s7ikp0mwzm00xj",
-      "seq": 141539,
-      "desc": "The Tigers designated Cheng for assignment Friday, Chris McCosky of The Detroit News reports.",
-      "player": {
-        "name": "Tsung-Che Cheng",
-        "posShortNames": "SS,2B",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y34_96_2.png",
-        "scorerId": "05y34",
-        "posIds": [
-          "005",
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10080",
-      "id": "rg0671wbmwzm00vo",
-      "seq": 141538,
-      "desc": "The Tigers designated Brieske for assignment Friday, Chris McCosky of The Detroit News reports.",
-      "player": {
-        "name": "Beau Brieske",
-        "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05t6u_96_5.png",
-        "scorerId": "05t6u",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "eyxxn79jmwziqzlt",
-      "seq": 141536,
-      "desc": "The Pittsburgh Pirates traded C Henry Davis to the Arizona Diamondbacks.",
-      "player": {
-        "name": "Henry Davis",
-        "posShortNames": "C",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05oxc_96_5.png",
-        "scorerId": "05oxc",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10240",
-      "id": "svuvttinmwziqzq9",
-      "seq": 141536,
-      "desc": "The Arizona Diamondbacks traded 1B Tim Tawa to the Pittsburgh Pirates.",
-      "player": {
-        "name": "Tim Tawa",
-        "posShortNames": "1B,2B,LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y4m_96_2.png",
-        "scorerId": "05y4m",
-        "posIds": [
-          "002",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10030",
-      "id": "2c1ouifgmwzhoewu",
-      "seq": 141535,
-      "desc": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $1.5 million buyout) for 2028.",
-      "player": {
-        "name": "Jazz Chisholm Jr.",
-        "posShortNames": "2B,3B",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs045qo_96_10.png",
-        "scorerId": "045qo",
-        "posIds": [
-          "003",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795798800000,
-      "teamId": "10260",
-      "id": "bh1ns4zimwzdcqaz",
-      "seq": 141534,
-      "desc": "The Pirates acquired Tawa from the Diamondbacks on Friday in exchange for Henry Davis, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Tim Tawa",
-        "posShortNames": "1B,2B,LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05y4m_96_2.png",
-        "scorerId": "05y4m",
-        "posIds": [
-          "002",
-          "003",
-          "009"
         ],
         "rookie": false,
         "minorsEligible": false,
