@@ -1,11 +1,181 @@
 {
-  "lastUpdated": "2026-11-30T05:45:05.154646Z",
+  "lastUpdated": "2026-11-30T18:05:03.645301Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10260",
+      "id": "sm5kimnhmx3eg5ts",
+      "seq": 141582,
+      "desc": "The Marlins and Vargas agreed to a one-year, $3 million contract Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Ildemaro Vargas",
+        "posShortNames": "1B",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0433b_96_12.png",
+        "scorerId": "0433b",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10160",
+      "id": "zi5z3q6smx3eg5ql",
+      "seq": 141581,
+      "desc": "The Marlins and Sanoja agreed to a seven-year, $65 million contract extension Monday, Christina De Nicola of MLB.com reports.",
+      "player": {
+        "name": "Javier Sanoja",
+        "posShortNames": "3B,2B,LF",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs062ho_96_2.png",
+        "scorerId": "062ho",
+        "posIds": [
+          "004",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10080",
+      "id": "i5sm17lcmx2v4zex",
+      "seq": 141580,
+      "desc": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports.",
+      "player": {
+        "name": "Kenley Jansen",
+        "posShortNames": "RP",
+        "teamShortName": "DET",
+        "teamName": "Detroit Tigers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01svz_96_16.png",
+        "scorerId": "01svz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10150",
+      "id": "27a8lcuzmx2v4zdp",
+      "seq": 141579,
+      "desc": "The Mets signed Payamps to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Joel Payamps",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aru_96_9.png",
+        "scorerId": "03aru",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10260",
+      "id": "hmigyhanmx2v4zay",
+      "seq": 141577,
+      "desc": "The Twins signed Walston to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Blake Walston",
+        "posShortNames": "SP",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs050s3_96_3.png",
+        "scorerId": "050s3",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10150",
+      "id": "avvc2s9zmx2v4z96",
+      "seq": 141576,
+      "desc": "The Diamondbacks signed Hamilton to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Ian Hamilton",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041w8_96_9.png",
+        "scorerId": "041w8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10020",
+      "id": "aunkwj4dmx2v4z6l",
+      "seq": 141575,
+      "desc": "The Padres signed Capra to a minor-league contract Sunday, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Vinny Capra",
+        "posShortNames": "SS,3B",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q26_96_2.png",
+        "scorerId": "04q26",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
     {
       "displayDate": 1795971600000,
       "teamId": "10290",
@@ -525,162 +695,6 @@
         "scorerId": "06aly",
         "posIds": [
           "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10170",
-      "id": "whkojgotmx12v93a",
-      "seq": 141550,
-      "desc": "Vesia signed a three-year, $39 million contract with the Mets on Saturday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Alex Vesia",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q05_96_9.png",
-        "scorerId": "04q05",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10050",
-      "id": "x1r1031fmx12v90o",
-      "seq": 141549,
-      "desc": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Adrian Morejon",
-        "posShortNames": "RP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs043ia_96_9.png",
-        "scorerId": "043ia",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10250",
-      "id": "5ghxk6ysmx0yjmx3",
-      "seq": 141548,
-      "desc": "Canning signed a one-year, $3.25 million contract with the Cardinals on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Griffin Canning",
-        "posShortNames": "SP",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eek_96_10.png",
-        "scorerId": "04eek",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10060",
-      "id": "j0n9tu36mx0yjmuj",
-      "seq": 141547,
-      "desc": "Martinez signed a two-year, $44 million contract with the White Sox on Saturday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Nick Martinez",
-        "posShortNames": "SP,RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02c4q_96_8.png",
-        "scorerId": "02c4q",
-        "posIds": [
-          "015",
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10150",
-      "id": "sfoljxu7mx0u803y",
-      "seq": 141546,
-      "desc": "Dubon signed a three-year, $30 million contract with Atlanta on Saturday.",
-      "player": {
-        "name": "Mauricio Dubon",
-        "posShortNames": "LF,2B,3B,SS",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aqw_96_12.png",
-        "scorerId": "03aqw",
-        "posIds": [
-          "009",
-          "003",
-          "004",
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10010",
-      "id": "us1u0h95mx0s7qq4",
-      "seq": 141545,
-      "desc": "The Orioles designated Nett for assignment Saturday, Andy Kostka of TheBanner.com reports.",
-      "player": {
-        "name": "Braden Nett",
-        "posShortNames": "SP",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066a6_96_1.png",
-        "scorerId": "066a6",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10150",
-      "id": "73smwae8mx0s7qnh",
-      "seq": 141544,
-      "desc": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports.",
-      "player": {
-        "name": "Tyler Mahle",
-        "posShortNames": "SP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0312g_96_14.png",
-        "scorerId": "0312g",
-        "posIds": [
-          "015"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -690,6 +704,176 @@
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1796058000000,
+      "teamId": "10260",
+      "id": "sm5kimnhmx3eg5ts",
+      "seq": 141582,
+      "desc": "The Marlins and Vargas agreed to a one-year, $3 million contract Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Ildemaro Vargas",
+        "posShortNames": "1B",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0433b_96_12.png",
+        "scorerId": "0433b",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10160",
+      "id": "zi5z3q6smx3eg5ql",
+      "seq": 141581,
+      "desc": "The Marlins and Sanoja agreed to a seven-year, $65 million contract extension Monday, Christina De Nicola of MLB.com reports.",
+      "player": {
+        "name": "Javier Sanoja",
+        "posShortNames": "3B,2B,LF",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs062ho_96_2.png",
+        "scorerId": "062ho",
+        "posIds": [
+          "004",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10080",
+      "id": "i5sm17lcmx2v4zex",
+      "seq": 141580,
+      "desc": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports.",
+      "player": {
+        "name": "Kenley Jansen",
+        "posShortNames": "RP",
+        "teamShortName": "DET",
+        "teamName": "Detroit Tigers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01svz_96_16.png",
+        "scorerId": "01svz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10150",
+      "id": "27a8lcuzmx2v4zdp",
+      "seq": 141579,
+      "desc": "The Mets signed Payamps to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Joel Payamps",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aru_96_9.png",
+        "scorerId": "03aru",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10260",
+      "id": "hmigyhanmx2v4zay",
+      "seq": 141577,
+      "desc": "The Twins signed Walston to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Blake Walston",
+        "posShortNames": "SP",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs050s3_96_3.png",
+        "scorerId": "050s3",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10150",
+      "id": "avvc2s9zmx2v4z96",
+      "seq": 141576,
+      "desc": "The Diamondbacks signed Hamilton to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Ian Hamilton",
+        "posShortNames": "RP",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041w8_96_9.png",
+        "scorerId": "041w8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1795971600000,
+      "teamId": "10020",
+      "id": "aunkwj4dmx2v4z6l",
+      "seq": 141575,
+      "desc": "The Padres signed Capra to a minor-league contract Sunday, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Vinny Capra",
+        "posShortNames": "SS,3B",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q26_96_2.png",
+        "scorerId": "04q26",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
       "displayDate": 1795971600000,
       "teamId": "10290",
       "id": "02emib2dmx2qd6h3",
@@ -1208,162 +1392,6 @@
         "scorerId": "06aly",
         "posIds": [
           "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10170",
-      "id": "whkojgotmx12v93a",
-      "seq": 141550,
-      "desc": "Vesia signed a three-year, $39 million contract with the Mets on Saturday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Alex Vesia",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q05_96_9.png",
-        "scorerId": "04q05",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10050",
-      "id": "x1r1031fmx12v90o",
-      "seq": 141549,
-      "desc": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Adrian Morejon",
-        "posShortNames": "RP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs043ia_96_9.png",
-        "scorerId": "043ia",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10250",
-      "id": "5ghxk6ysmx0yjmx3",
-      "seq": 141548,
-      "desc": "Canning signed a one-year, $3.25 million contract with the Cardinals on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Griffin Canning",
-        "posShortNames": "SP",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eek_96_10.png",
-        "scorerId": "04eek",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10060",
-      "id": "j0n9tu36mx0yjmuj",
-      "seq": 141547,
-      "desc": "Martinez signed a two-year, $44 million contract with the White Sox on Saturday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Nick Martinez",
-        "posShortNames": "SP,RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02c4q_96_8.png",
-        "scorerId": "02c4q",
-        "posIds": [
-          "015",
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10150",
-      "id": "sfoljxu7mx0u803y",
-      "seq": 141546,
-      "desc": "Dubon signed a three-year, $30 million contract with Atlanta on Saturday.",
-      "player": {
-        "name": "Mauricio Dubon",
-        "posShortNames": "LF,2B,3B,SS",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aqw_96_12.png",
-        "scorerId": "03aqw",
-        "posIds": [
-          "009",
-          "003",
-          "004",
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10010",
-      "id": "us1u0h95mx0s7qq4",
-      "seq": 141545,
-      "desc": "The Orioles designated Nett for assignment Saturday, Andy Kostka of TheBanner.com reports.",
-      "player": {
-        "name": "Braden Nett",
-        "posShortNames": "SP",
-        "teamShortName": "BAL",
-        "teamName": "Baltimore Orioles",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066a6_96_1.png",
-        "scorerId": "066a6",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10150",
-      "id": "73smwae8mx0s7qnh",
-      "seq": 141544,
-      "desc": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports.",
-      "player": {
-        "name": "Tyler Mahle",
-        "posShortNames": "SP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0312g_96_14.png",
-        "scorerId": "0312g",
-        "posIds": [
-          "015"
         ],
         "rookie": false,
         "minorsEligible": false,
