@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T18:05:03.645301Z",
+  "lastUpdated": "2026-12-01T13:46:54.522219Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -7,6 +7,602 @@
   "seasonStats": {},
   "transactions": [
     {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "gvfavssomx4a7bg7",
+      "seq": 141607,
+      "desc": "The Seattle Mariners traded SP Nathan Taylor to the New York Yankees.",
+      "player": {
+        "name": "Nathan Taylor",
+        "posShortNames": "SP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "",
+        "scorerId": "078l0",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10130",
+      "id": "kp0qp00tmx4a7c3s",
+      "seq": 141607,
+      "desc": "The New York Yankees traded SS Jos\u00e9 Caballero to the Seattle Mariners.",
+      "player": {
+        "name": "Jose Caballero",
+        "posShortNames": "SS,3B,RF",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eig_96_4.png",
+        "scorerId": "04eig",
+        "posIds": [
+          "005",
+          "004",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "0btu8eclmx4a7d1x",
+      "seq": 141607,
+      "desc": "The Seattle Mariners traded RP Michael Rucker to the New York Yankees.",
+      "player": {
+        "name": "Michael Rucker",
+        "posShortNames": "RP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0429q_96_7.png",
+        "scorerId": "0429q",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10121",
+      "id": "cv2c19cnmx49d6cz",
+      "seq": 141606,
+      "desc": "Springs agreed to a one-year, $4 million contract with the Rays on Monday, Will Sammon of The Athletic reports.",
+      "player": {
+        "name": "Jeffrey Springs",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mlr_96_10.png",
+        "scorerId": "04mlr",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10090",
+      "id": "wxcmjkt4mx49d6b9",
+      "seq": 141605,
+      "desc": "Straw signed a one-year, $4.5 million contract with Kansas City on Monday, Ben Nicholson-Smith of Sportsnet.ca reports.",
+      "player": {
+        "name": "Myles Straw",
+        "posShortNames": "CF,LF,RF",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qqb_96_9.png",
+        "scorerId": "03qqb",
+        "posIds": [
+          "010",
+          "009",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10260",
+      "id": "c2tqmbszmx40pwrv",
+      "seq": 141604,
+      "desc": "Locklear was released by the Diamondbacks on Monday, Aaron Hughes of SI.com reports.",
+      "player": {
+        "name": "Tyler Locklear",
+        "posShortNames": "1B",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05xu8_96_2.png",
+        "scorerId": "05xu8",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10280",
+      "id": "m0k4rcj4mx40pwpu",
+      "seq": 141603,
+      "desc": "Hernandez signed a minor-league contract with the Diamondbacks on Monday, which includes an invitation to spring training, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Jonathan Hernandez",
+        "posShortNames": "RP",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mgq_96_8.png",
+        "scorerId": "03mgq",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10080",
+      "id": "eaudw74pmx3vc5wy",
+      "seq": 141601,
+      "desc": "The Phillies and Torres agreed to a one-year, $12 million contract Monday, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Gleyber Torres",
+        "posShortNames": "2B",
+        "teamShortName": "PHI",
+        "teamName": "Philadelphia Phillies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031t0_96_14.png",
+        "scorerId": "031t0",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10190",
+      "id": "81ijljxbmx3vc5vk",
+      "seq": 141600,
+      "desc": "The Nationals and Hearn agreed to a one-year, $2.5 million contract with a $2.75 million club option for 2028 on Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Taylor Hearn",
+        "posShortNames": "RP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02nc0_96_7.png",
+        "scorerId": "02nc0",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "anfwj8namx3vc5ui",
+      "seq": 141599,
+      "desc": "The Rays signed Boyd to a one-year, $13 million contract Monday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Matthew Boyd",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02n4s_96_14.png",
+        "scorerId": "02n4s",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10030",
+      "id": "8f3fakurmx3vc5t9",
+      "seq": 141598,
+      "desc": "The Yankee re-signed Blackburn to a two-year, $12 million contract Monday, Jorge Castillo of ESPN.com reports.",
+      "player": {
+        "name": "Paul Blackburn",
+        "posShortNames": "RP,SP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mwd_96_14.png",
+        "scorerId": "02mwd",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10280",
+      "id": "3zgskk8kmx3vc5rv",
+      "seq": 141597,
+      "desc": "The Dodgers and Holmes agreed to a contract Monday, Katie Woo of The Athletic reports.",
+      "player": {
+        "name": "Clay Holmes",
+        "posShortNames": "SP",
+        "teamShortName": "LAD",
+        "teamName": "Los Angeles Dodgers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02bx4_96_13.png",
+        "scorerId": "02bx4",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10030",
+      "id": "w548ogbwmx3vc5p7",
+      "seq": 141596,
+      "desc": "The Yankees claimed Abner off waivers from the Nationals on Monday.",
+      "player": {
+        "name": "Philip Abner",
+        "posShortNames": "RP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uab_96_1.png",
+        "scorerId": "05uab",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10060",
+      "id": "x4r6ao9wmx3r0j85",
+      "seq": 141595,
+      "desc": "The White Sox designated Nishida for assignment Monday.",
+      "player": {
+        "name": "Rikuu Nishida",
+        "posShortNames": "RF,2B,LF",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "06gju",
+        "posIds": [
+          "011",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10105",
+      "id": "l99i891emx3r0j76",
+      "seq": 141594,
+      "desc": "The Twins and Okert agreed to a one-year, $7 million contract with a club option for 2028 on Monday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Steven Okert",
+        "posShortNames": "RP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02myt_96_11.png",
+        "scorerId": "02myt",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10100",
+      "id": "sups83fumx3r0j62",
+      "seq": 141593,
+      "desc": "The Twins and Bradley agreed to a five-year, $72 million contract extension Monday, Bobby Nightengale of the Minneapolis Star-Tribune reports.",
+      "player": {
+        "name": "Taj Bradley",
+        "posShortNames": "SP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr8_96_4.png",
+        "scorerId": "04pr8",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10270",
+      "id": "u6xalro5mx3r0j4s",
+      "seq": 141592,
+      "desc": "The Rangers claimed Harris off waivers from the Rockies on Monday.",
+      "player": {
+        "name": "Hayden Harris",
+        "posShortNames": "RP",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
+        "scorerId": "0664g",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "j9l0rkjimx3r0j3j",
+      "seq": 141591,
+      "desc": "The Rays and Rasmussen agreed to a three-year, $60 million contract extension Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Drew Rasmussen",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eee_96_9.png",
+        "scorerId": "04eee",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10121",
+      "id": "adlp11ukmx3r0j1t",
+      "seq": 141590,
+      "desc": "The Athletics designated Rock for assignment Monday.",
+      "player": {
+        "name": "Joe Rock",
+        "posShortNames": "SP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05tdd_96_2.png",
+        "scorerId": "05tdd",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10170",
+      "id": "aj32nfcemx3r0iza",
+      "seq": 141589,
+      "desc": "The Athletics claimed Stock off waivers from the Mets on Monday.",
+      "player": {
+        "name": "Robert Stock",
+        "posShortNames": "RP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01shb_96_8.png",
+        "scorerId": "01shb",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10240",
+      "id": "6ceseb5tmx3mov2e",
+      "seq": 141588,
+      "desc": "The Pirates and Wong agreed to a one-year, $1.225 million contract Monday, Rob Bradford of WEEI.com reports.",
+      "player": {
+        "name": "Connor Wong",
+        "posShortNames": "C",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04efi_96_8.png",
+        "scorerId": "04efi",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10290",
+      "id": "ab83yxvcmx3mov1a",
+      "seq": 141587,
+      "desc": "The Pirates signed Sears to a one-year, $1.75 million contract Monday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "J.P. Sears",
+        "posShortNames": "SP",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eld_96_4.png",
+        "scorerId": "04eld",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10070",
+      "id": "nbosb1brmx3mouzy",
+      "seq": 141586,
+      "desc": "Atlanta claimed Tena off waivers from the Guardians on Monday, Francys Romero of BeisbolFR.com reports.",
+      "player": {
+        "name": "Jose Tena",
+        "posShortNames": "DH,2B,LF",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
+        "scorerId": "04sxv",
+        "posIds": [
+          "013",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10170",
+      "id": "6aep7rm3mx3mouyp",
+      "seq": 141585,
+      "desc": "The Mariners claimed Anderson off waivers from the Mets on Monday, Anthony DiComo of MLB.com reports.",
+      "player": {
+        "name": "Jack Anderson",
+        "posShortNames": "RP,SP",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "060uk",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "z5ehyac2mx3mouxc",
+      "seq": 141584,
+      "desc": "The Reds and Sulser agreed to a one-year, $1.25 million contract Monday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+      "player": {
+        "name": "Cole Sulser",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031hc_96_10.png",
+        "scorerId": "031hc",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10020",
+      "id": "uo4fmyfsmx3mouvm",
+      "seq": 141583,
+      "desc": "The Athletics and Kiner-Falefa agreed to a one-year contract Monday, Martin Gallegos of MLB.com reports.",
+      "player": {
+        "name": "Isiah Kiner-Falefa",
+        "posShortNames": "2B",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031b3_96_12.png",
+        "scorerId": "031b3",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
       "displayDate": 1796058000000,
       "teamId": "10260",
       "id": "sm5kimnhmx3eg5ts",
@@ -95,615 +691,607 @@
             "typeId": "4"
           }
         ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10260",
-      "id": "hmigyhanmx2v4zay",
-      "seq": 141577,
-      "desc": "The Twins signed Walston to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Blake Walston",
-        "posShortNames": "SP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs050s3_96_3.png",
-        "scorerId": "050s3",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10150",
-      "id": "avvc2s9zmx2v4z96",
-      "seq": 141576,
-      "desc": "The Diamondbacks signed Hamilton to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Ian Hamilton",
-        "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041w8_96_9.png",
-        "scorerId": "041w8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10020",
-      "id": "aunkwj4dmx2v4z6l",
-      "seq": 141575,
-      "desc": "The Padres signed Capra to a minor-league contract Sunday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Vinny Capra",
-        "posShortNames": "SS,3B",
-        "teamShortName": "BOS",
-        "teamName": "Boston Red Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q26_96_2.png",
-        "scorerId": "04q26",
-        "posIds": [
-          "005",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "02emib2dmx2qd6h3",
-      "seq": 141574,
-      "desc": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Shane Bieber",
-        "posShortNames": "SP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rf_96_11.png",
-        "scorerId": "041rf",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "t5qmjqw4mx2qd6fj",
-      "seq": 141573,
-      "desc": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Ty France",
-        "posShortNames": "1B",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03whq_96_10.png",
-        "scorerId": "03whq",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10250",
-      "id": "jihidd3cmx2qd6e1",
-      "seq": 141572,
-      "desc": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Alec Burleson",
-        "posShortNames": "1B,LF,RF",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jr0_96_4.png",
-        "scorerId": "05jr0",
-        "posIds": [
-          "002",
-          "009",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "lc2vyqu7mx2qd6cb",
-      "seq": 141571,
-      "desc": "Abreu signed a three-year, $37.5 million contract with the Padres on Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Bryan Abreu",
-        "posShortNames": "RP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04tlv_96_10.png",
-        "scorerId": "04tlv",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "zrgo98limx2qd6a7",
-      "seq": 141570,
-      "desc": "The Padres re-signed King to a four-year, $108 million contract Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Michael King",
-        "posShortNames": "SP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041wv_96_9.png",
-        "scorerId": "041wv",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "pzcnwwvvmx2qd67q",
-      "seq": 141569,
-      "desc": "The Padres and Suzuki agreed to a five-year, $110 million contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Seiya Suzuki",
-        "posShortNames": "RF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04b02_96_5.png",
-        "scorerId": "04b02",
-        "posIds": [
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10050",
-      "id": "llslvlwcmx2m1i3j",
-      "seq": 141568,
-      "desc": "The Blue Jays designated Cairo for assignment Sunday, Keegan Matheson of MLB.com reports.",
-      "player": {
-        "name": "Christian Cairo",
-        "posShortNames": "SS,3B",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "0513m",
-        "posIds": [
-          "005",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "ormg7ch3mx2hpu1z",
-      "seq": 141567,
-      "desc": "Atlanta signed Mushinksi to a minor-league contract Sunday, Lindsay Crosby of BravesToday.com reports.",
-      "player": {
-        "name": "Parker Mushinski",
-        "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ei3_96_3.png",
-        "scorerId": "04ei3",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10030",
-      "id": "zwjp1ugkmx2hptzg",
-      "seq": 141566,
-      "desc": "Arraez and the Yankees agreed to terms on a three-year, $45 million contract Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Luis Arraez",
-        "posShortNames": "2B",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mew_96_11.png",
-        "scorerId": "03mew",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "beks5nhumx292i09",
-      "seq": 141565,
-      "desc": "The Rockies designated Criswell for assignment Sunday.",
-      "player": {
-        "name": "Jeff Criswell",
-        "posShortNames": "SP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
-        "scorerId": "05gx2",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
-            "typeId": "2"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10050",
-      "id": "tjcbtdukmx292hy9",
-      "seq": 141564,
-      "desc": "The Blue Jays designated Ross for assignment Sunday, Mitch Bannon of The Athletic reports.",
-      "player": {
-        "name": "Shawn Ross",
-        "posShortNames": "C",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "068xz",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "370pbn6umx292hwf",
-      "seq": 141563,
-      "desc": "Herget agreed to a one-year, $1.5 million contract with the Reds on Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Jimmy Herget",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qln_96_13.png",
-        "scorerId": "03qln",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10040",
-      "id": "1stt626pmx292htv",
-      "seq": 141562,
-      "desc": "Mullins agreed to a one-year, $3.75 million contract with the Rangers on Sunday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Cedric Mullins",
-        "posShortNames": "CF",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qr0_96_12.png",
-        "scorerId": "03qr0",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10070",
-      "id": "6sxkd83hmx24qtxm",
-      "seq": 141561,
-      "desc": "Brogdon agreed to a minor-league contract with the Tigers on Sunday, Evan Woodbery of MLive.com reports.",
-      "player": {
-        "name": "Connor Brogdon",
-        "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ek8_96_7.png",
-        "scorerId": "04ek8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10210",
-      "id": "basvqnalmx24qtu9",
-      "seq": 141559,
-      "desc": "De Los Santos agreed to a one-year, $2.6 million contract with the Reds on Sunday, which includes a club option for 2028, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Enyel De Los Santos",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03y4y_96_9.png",
-        "scorerId": "03y4y",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10130",
-      "id": "r19bzfz0mx24qtri",
-      "seq": 141558,
-      "desc": "Ibanez agreed to a minor-league contract with Atlanta on Sunday that includes an invitation to big-league spring training, Francys Romero of BeisbolFR.com reports.",
-      "player": {
-        "name": "Andy Ibanez",
-        "posShortNames": "3B,2B",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mm4_96_11.png",
-        "scorerId": "03mm4",
-        "posIds": [
-          "004",
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10130",
-      "id": "700mdmhzmx20f7vx",
-      "seq": 141557,
-      "desc": "Raley agreed to a one-year contract with the Rangers on Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Luke Raley",
-        "posShortNames": "RF,1B",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041ts_96_10.png",
-        "scorerId": "041ts",
-        "posIds": [
-          "011",
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10140",
-      "id": "qk5eklkvmx1z0ao3",
-      "seq": 141556,
-      "desc": "Imanaga agreed to a three-year, $51 million contract with the Rangers on Sunday, Patrick Mooney of The Athletic reports.",
-      "player": {
-        "name": "Shota Imanaga",
-        "posShortNames": "SP",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ge9_96_3.png",
-        "scorerId": "05ge9",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10100",
-      "id": "ucpqn415mx1fu7gf",
-      "seq": 141555,
-      "desc": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Edmundo Sosa",
-        "posShortNames": "LF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zpf_96_13.png",
-        "scorerId": "02zpf",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10100",
-      "id": "21ncbfzemx1bij0h",
-      "seq": 141554,
-      "desc": "The Mets signed Canterino (shoulder) to a minor-league contract Saturday, Aaron Gleeman of AaronGleeman.com reports.",
-      "player": {
-        "name": "Matt Canterino",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0511v_96_2.png",
-        "scorerId": "0511v",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10010",
-      "id": "3hvme7v3mx176uyx",
-      "seq": 141553,
-      "desc": "The Mets signed Taveras to a minor-league contract Saturday, Joel Sherman of the New York Post reports.",
-      "player": {
-        "name": "Leody Taveras",
-        "posShortNames": "CF",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pzo_96_8.png",
-        "scorerId": "03pzo",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10070",
-      "id": "7y5ej7wxmx12v96n",
-      "seq": 141552,
-      "desc": "The Guardians designated Tena for assignment Saturday.",
-      "player": {
-        "name": "Jose Tena",
-        "posShortNames": "DH,2B,LF",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
-        "scorerId": "04sxv",
-        "posIds": [
-          "013",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10170",
-      "id": "bg5ixjammx12v94p",
-      "seq": 141551,
-      "desc": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Carson Benge",
-        "posShortNames": "RF",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06aly_96_2.png",
-        "scorerId": "06aly",
-        "posIds": [
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
       }
     }
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "gvfavssomx4a7bg7",
+      "seq": 141607,
+      "desc": "The Seattle Mariners traded SP Nathan Taylor to the New York Yankees.",
+      "player": {
+        "name": "Nathan Taylor",
+        "posShortNames": "SP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "",
+        "scorerId": "078l0",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10130",
+      "id": "kp0qp00tmx4a7c3s",
+      "seq": 141607,
+      "desc": "The New York Yankees traded SS Jos\u00e9 Caballero to the Seattle Mariners.",
+      "player": {
+        "name": "Jose Caballero",
+        "posShortNames": "SS,3B,RF",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eig_96_4.png",
+        "scorerId": "04eig",
+        "posIds": [
+          "005",
+          "004",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "0btu8eclmx4a7d1x",
+      "seq": 141607,
+      "desc": "The Seattle Mariners traded RP Michael Rucker to the New York Yankees.",
+      "player": {
+        "name": "Michael Rucker",
+        "posShortNames": "RP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0429q_96_7.png",
+        "scorerId": "0429q",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10121",
+      "id": "cv2c19cnmx49d6cz",
+      "seq": 141606,
+      "desc": "Springs agreed to a one-year, $4 million contract with the Rays on Monday, Will Sammon of The Athletic reports.",
+      "player": {
+        "name": "Jeffrey Springs",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mlr_96_10.png",
+        "scorerId": "04mlr",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10090",
+      "id": "wxcmjkt4mx49d6b9",
+      "seq": 141605,
+      "desc": "Straw signed a one-year, $4.5 million contract with Kansas City on Monday, Ben Nicholson-Smith of Sportsnet.ca reports.",
+      "player": {
+        "name": "Myles Straw",
+        "posShortNames": "CF,LF,RF",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qqb_96_9.png",
+        "scorerId": "03qqb",
+        "posIds": [
+          "010",
+          "009",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10260",
+      "id": "c2tqmbszmx40pwrv",
+      "seq": 141604,
+      "desc": "Locklear was released by the Diamondbacks on Monday, Aaron Hughes of SI.com reports.",
+      "player": {
+        "name": "Tyler Locklear",
+        "posShortNames": "1B",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05xu8_96_2.png",
+        "scorerId": "05xu8",
+        "posIds": [
+          "002"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10280",
+      "id": "m0k4rcj4mx40pwpu",
+      "seq": 141603,
+      "desc": "Hernandez signed a minor-league contract with the Diamondbacks on Monday, which includes an invitation to spring training, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Jonathan Hernandez",
+        "posShortNames": "RP",
+        "teamShortName": "ARI",
+        "teamName": "Arizona Diamondbacks",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mgq_96_8.png",
+        "scorerId": "03mgq",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10080",
+      "id": "eaudw74pmx3vc5wy",
+      "seq": 141601,
+      "desc": "The Phillies and Torres agreed to a one-year, $12 million contract Monday, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Gleyber Torres",
+        "posShortNames": "2B",
+        "teamShortName": "PHI",
+        "teamName": "Philadelphia Phillies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031t0_96_14.png",
+        "scorerId": "031t0",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10190",
+      "id": "81ijljxbmx3vc5vk",
+      "seq": 141600,
+      "desc": "The Nationals and Hearn agreed to a one-year, $2.5 million contract with a $2.75 million club option for 2028 on Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Taylor Hearn",
+        "posShortNames": "RP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02nc0_96_7.png",
+        "scorerId": "02nc0",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "anfwj8namx3vc5ui",
+      "seq": 141599,
+      "desc": "The Rays signed Boyd to a one-year, $13 million contract Monday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Matthew Boyd",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02n4s_96_14.png",
+        "scorerId": "02n4s",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10030",
+      "id": "8f3fakurmx3vc5t9",
+      "seq": 141598,
+      "desc": "The Yankee re-signed Blackburn to a two-year, $12 million contract Monday, Jorge Castillo of ESPN.com reports.",
+      "player": {
+        "name": "Paul Blackburn",
+        "posShortNames": "RP,SP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mwd_96_14.png",
+        "scorerId": "02mwd",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10280",
+      "id": "3zgskk8kmx3vc5rv",
+      "seq": 141597,
+      "desc": "The Dodgers and Holmes agreed to a contract Monday, Katie Woo of The Athletic reports.",
+      "player": {
+        "name": "Clay Holmes",
+        "posShortNames": "SP",
+        "teamShortName": "LAD",
+        "teamName": "Los Angeles Dodgers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02bx4_96_13.png",
+        "scorerId": "02bx4",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10030",
+      "id": "w548ogbwmx3vc5p7",
+      "seq": 141596,
+      "desc": "The Yankees claimed Abner off waivers from the Nationals on Monday.",
+      "player": {
+        "name": "Philip Abner",
+        "posShortNames": "RP",
+        "teamShortName": "NYY",
+        "teamName": "New York Yankees",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uab_96_1.png",
+        "scorerId": "05uab",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10060",
+      "id": "x4r6ao9wmx3r0j85",
+      "seq": 141595,
+      "desc": "The White Sox designated Nishida for assignment Monday.",
+      "player": {
+        "name": "Rikuu Nishida",
+        "posShortNames": "RF,2B,LF",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "06gju",
+        "posIds": [
+          "011",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10105",
+      "id": "l99i891emx3r0j76",
+      "seq": 141594,
+      "desc": "The Twins and Okert agreed to a one-year, $7 million contract with a club option for 2028 on Monday, Jon Heyman of the New York Post reports.",
+      "player": {
+        "name": "Steven Okert",
+        "posShortNames": "RP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02myt_96_11.png",
+        "scorerId": "02myt",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10100",
+      "id": "sups83fumx3r0j62",
+      "seq": 141593,
+      "desc": "The Twins and Bradley agreed to a five-year, $72 million contract extension Monday, Bobby Nightengale of the Minneapolis Star-Tribune reports.",
+      "player": {
+        "name": "Taj Bradley",
+        "posShortNames": "SP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr8_96_4.png",
+        "scorerId": "04pr8",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10270",
+      "id": "u6xalro5mx3r0j4s",
+      "seq": 141592,
+      "desc": "The Rangers claimed Harris off waivers from the Rockies on Monday.",
+      "player": {
+        "name": "Hayden Harris",
+        "posShortNames": "RP",
+        "teamShortName": "TEX",
+        "teamName": "Texas Rangers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
+        "scorerId": "0664g",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "j9l0rkjimx3r0j3j",
+      "seq": 141591,
+      "desc": "The Rays and Rasmussen agreed to a three-year, $60 million contract extension Monday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Drew Rasmussen",
+        "posShortNames": "SP",
+        "teamShortName": "TB",
+        "teamName": "Tampa Bay Rays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eee_96_9.png",
+        "scorerId": "04eee",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10121",
+      "id": "adlp11ukmx3r0j1t",
+      "seq": 141590,
+      "desc": "The Athletics designated Rock for assignment Monday.",
+      "player": {
+        "name": "Joe Rock",
+        "posShortNames": "SP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05tdd_96_2.png",
+        "scorerId": "05tdd",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10170",
+      "id": "aj32nfcemx3r0iza",
+      "seq": 141589,
+      "desc": "The Athletics claimed Stock off waivers from the Mets on Monday.",
+      "player": {
+        "name": "Robert Stock",
+        "posShortNames": "RP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01shb_96_8.png",
+        "scorerId": "01shb",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10240",
+      "id": "6ceseb5tmx3mov2e",
+      "seq": 141588,
+      "desc": "The Pirates and Wong agreed to a one-year, $1.225 million contract Monday, Rob Bradford of WEEI.com reports.",
+      "player": {
+        "name": "Connor Wong",
+        "posShortNames": "C",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04efi_96_8.png",
+        "scorerId": "04efi",
+        "posIds": [
+          "001"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10290",
+      "id": "ab83yxvcmx3mov1a",
+      "seq": 141587,
+      "desc": "The Pirates signed Sears to a one-year, $1.75 million contract Monday, Mark Feinsand of MLB.com reports.",
+      "player": {
+        "name": "J.P. Sears",
+        "posShortNames": "SP",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eld_96_4.png",
+        "scorerId": "04eld",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10070",
+      "id": "nbosb1brmx3mouzy",
+      "seq": 141586,
+      "desc": "Atlanta claimed Tena off waivers from the Guardians on Monday, Francys Romero of BeisbolFR.com reports.",
+      "player": {
+        "name": "Jose Tena",
+        "posShortNames": "DH,2B,LF",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
+        "scorerId": "04sxv",
+        "posIds": [
+          "013",
+          "003",
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10170",
+      "id": "6aep7rm3mx3mouyp",
+      "seq": 141585,
+      "desc": "The Mariners claimed Anderson off waivers from the Mets on Monday, Anthony DiComo of MLB.com reports.",
+      "player": {
+        "name": "Jack Anderson",
+        "posShortNames": "RP,SP",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "060uk",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10040",
+      "id": "z5ehyac2mx3mouxc",
+      "seq": 141584,
+      "desc": "The Reds and Sulser agreed to a one-year, $1.25 million contract Monday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+      "player": {
+        "name": "Cole Sulser",
+        "posShortNames": "RP",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031hc_96_10.png",
+        "scorerId": "031hc",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796058000000,
+      "teamId": "10020",
+      "id": "uo4fmyfsmx3mouvm",
+      "seq": 141583,
+      "desc": "The Athletics and Kiner-Falefa agreed to a one-year contract Monday, Martin Gallegos of MLB.com reports.",
+      "player": {
+        "name": "Isiah Kiner-Falefa",
+        "posShortNames": "2B",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031b3_96_12.png",
+        "scorerId": "031b3",
+        "posIds": [
+          "003"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
       "displayDate": 1796058000000,
       "teamId": "10260",
       "id": "sm5kimnhmx3eg5ts",
@@ -792,610 +1380,6 @@
             "typeId": "4"
           }
         ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10260",
-      "id": "hmigyhanmx2v4zay",
-      "seq": 141577,
-      "desc": "The Twins signed Walston to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Blake Walston",
-        "posShortNames": "SP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs050s3_96_3.png",
-        "scorerId": "050s3",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10150",
-      "id": "avvc2s9zmx2v4z96",
-      "seq": 141576,
-      "desc": "The Diamondbacks signed Hamilton to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Ian Hamilton",
-        "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041w8_96_9.png",
-        "scorerId": "041w8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10020",
-      "id": "aunkwj4dmx2v4z6l",
-      "seq": 141575,
-      "desc": "The Padres signed Capra to a minor-league contract Sunday, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Vinny Capra",
-        "posShortNames": "SS,3B",
-        "teamShortName": "BOS",
-        "teamName": "Boston Red Sox",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q26_96_2.png",
-        "scorerId": "04q26",
-        "posIds": [
-          "005",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "02emib2dmx2qd6h3",
-      "seq": 141574,
-      "desc": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Shane Bieber",
-        "posShortNames": "SP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041rf_96_11.png",
-        "scorerId": "041rf",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "t5qmjqw4mx2qd6fj",
-      "seq": 141573,
-      "desc": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Ty France",
-        "posShortNames": "1B",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03whq_96_10.png",
-        "scorerId": "03whq",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10250",
-      "id": "jihidd3cmx2qd6e1",
-      "seq": 141572,
-      "desc": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Alec Burleson",
-        "posShortNames": "1B,LF,RF",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jr0_96_4.png",
-        "scorerId": "05jr0",
-        "posIds": [
-          "002",
-          "009",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "lc2vyqu7mx2qd6cb",
-      "seq": 141571,
-      "desc": "Abreu signed a three-year, $37.5 million contract with the Padres on Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Bryan Abreu",
-        "posShortNames": "RP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04tlv_96_10.png",
-        "scorerId": "04tlv",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "zrgo98limx2qd6a7",
-      "seq": 141570,
-      "desc": "The Padres re-signed King to a four-year, $108 million contract Sunday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Michael King",
-        "posShortNames": "SP",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041wv_96_9.png",
-        "scorerId": "041wv",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10290",
-      "id": "pzcnwwvvmx2qd67q",
-      "seq": 141569,
-      "desc": "The Padres and Suzuki agreed to a five-year, $110 million contract Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Seiya Suzuki",
-        "posShortNames": "RF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04b02_96_5.png",
-        "scorerId": "04b02",
-        "posIds": [
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10050",
-      "id": "llslvlwcmx2m1i3j",
-      "seq": 141568,
-      "desc": "The Blue Jays designated Cairo for assignment Sunday, Keegan Matheson of MLB.com reports.",
-      "player": {
-        "name": "Christian Cairo",
-        "posShortNames": "SS,3B",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "0513m",
-        "posIds": [
-          "005",
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "ormg7ch3mx2hpu1z",
-      "seq": 141567,
-      "desc": "Atlanta signed Mushinksi to a minor-league contract Sunday, Lindsay Crosby of BravesToday.com reports.",
-      "player": {
-        "name": "Parker Mushinski",
-        "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ei3_96_3.png",
-        "scorerId": "04ei3",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10030",
-      "id": "zwjp1ugkmx2hptzg",
-      "seq": 141566,
-      "desc": "Arraez and the Yankees agreed to terms on a three-year, $45 million contract Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Luis Arraez",
-        "posShortNames": "2B",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mew_96_11.png",
-        "scorerId": "03mew",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "beks5nhumx292i09",
-      "seq": 141565,
-      "desc": "The Rockies designated Criswell for assignment Sunday.",
-      "player": {
-        "name": "Jeff Criswell",
-        "posShortNames": "SP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
-        "scorerId": "05gx2",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
-            "typeId": "2"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10050",
-      "id": "tjcbtdukmx292hy9",
-      "seq": 141564,
-      "desc": "The Blue Jays designated Ross for assignment Sunday, Mitch Bannon of The Athletic reports.",
-      "player": {
-        "name": "Shawn Ross",
-        "posShortNames": "C",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "068xz",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10270",
-      "id": "370pbn6umx292hwf",
-      "seq": 141563,
-      "desc": "Herget agreed to a one-year, $1.5 million contract with the Reds on Sunday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Jimmy Herget",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qln_96_13.png",
-        "scorerId": "03qln",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10040",
-      "id": "1stt626pmx292htv",
-      "seq": 141562,
-      "desc": "Mullins agreed to a one-year, $3.75 million contract with the Rangers on Sunday, Ken Rosenthal of The Athletic reports.",
-      "player": {
-        "name": "Cedric Mullins",
-        "posShortNames": "CF",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qr0_96_12.png",
-        "scorerId": "03qr0",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10070",
-      "id": "6sxkd83hmx24qtxm",
-      "seq": 141561,
-      "desc": "Brogdon agreed to a minor-league contract with the Tigers on Sunday, Evan Woodbery of MLive.com reports.",
-      "player": {
-        "name": "Connor Brogdon",
-        "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ek8_96_7.png",
-        "scorerId": "04ek8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10210",
-      "id": "basvqnalmx24qtu9",
-      "seq": 141559,
-      "desc": "De Los Santos agreed to a one-year, $2.6 million contract with the Reds on Sunday, which includes a club option for 2028, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "Enyel De Los Santos",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03y4y_96_9.png",
-        "scorerId": "03y4y",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10130",
-      "id": "r19bzfz0mx24qtri",
-      "seq": 141558,
-      "desc": "Ibanez agreed to a minor-league contract with Atlanta on Sunday that includes an invitation to big-league spring training, Francys Romero of BeisbolFR.com reports.",
-      "player": {
-        "name": "Andy Ibanez",
-        "posShortNames": "3B,2B",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mm4_96_11.png",
-        "scorerId": "03mm4",
-        "posIds": [
-          "004",
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10130",
-      "id": "700mdmhzmx20f7vx",
-      "seq": 141557,
-      "desc": "Raley agreed to a one-year contract with the Rangers on Sunday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Luke Raley",
-        "posShortNames": "RF,1B",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs041ts_96_10.png",
-        "scorerId": "041ts",
-        "posIds": [
-          "011",
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795971600000,
-      "teamId": "10140",
-      "id": "qk5eklkvmx1z0ao3",
-      "seq": 141556,
-      "desc": "Imanaga agreed to a three-year, $51 million contract with the Rangers on Sunday, Patrick Mooney of The Athletic reports.",
-      "player": {
-        "name": "Shota Imanaga",
-        "posShortNames": "SP",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05ge9_96_3.png",
-        "scorerId": "05ge9",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10100",
-      "id": "ucpqn415mx1fu7gf",
-      "seq": 141555,
-      "desc": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Edmundo Sosa",
-        "posShortNames": "LF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02zpf_96_13.png",
-        "scorerId": "02zpf",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10100",
-      "id": "21ncbfzemx1bij0h",
-      "seq": 141554,
-      "desc": "The Mets signed Canterino (shoulder) to a minor-league contract Saturday, Aaron Gleeman of AaronGleeman.com reports.",
-      "player": {
-        "name": "Matt Canterino",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0511v_96_2.png",
-        "scorerId": "0511v",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10010",
-      "id": "3hvme7v3mx176uyx",
-      "seq": 141553,
-      "desc": "The Mets signed Taveras to a minor-league contract Saturday, Joel Sherman of the New York Post reports.",
-      "player": {
-        "name": "Leody Taveras",
-        "posShortNames": "CF",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pzo_96_8.png",
-        "scorerId": "03pzo",
-        "posIds": [
-          "010"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10070",
-      "id": "7y5ej7wxmx12v96n",
-      "seq": 141552,
-      "desc": "The Guardians designated Tena for assignment Saturday.",
-      "player": {
-        "name": "Jose Tena",
-        "posShortNames": "DH,2B,LF",
-        "teamShortName": "CLE",
-        "teamName": "Cleveland Guardians",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
-        "scorerId": "04sxv",
-        "posIds": [
-          "013",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1795885200000,
-      "teamId": "10170",
-      "id": "bg5ixjammx12v94p",
-      "seq": 141551,
-      "desc": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Carson Benge",
-        "posShortNames": "RF",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06aly_96_2.png",
-        "scorerId": "06aly",
-        "posIds": [
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
       }
     }
   ],
