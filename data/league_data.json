@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T13:46:54.522219Z",
+  "lastUpdated": "2026-12-02T14:47:27.238008Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -7,18 +7,18 @@
   "seasonStats": {},
   "transactions": [
     {
-      "displayDate": 1796144400000,
-      "teamId": "10030",
-      "id": "gvfavssomx4a7bg7",
-      "seq": 141607,
-      "desc": "The Seattle Mariners traded SP Nathan Taylor to the New York Yankees.",
+      "displayDate": 1796230800000,
+      "teamId": "10105",
+      "id": "aeog71bfmx5xsxgs",
+      "seq": 141638,
+      "desc": "The Milwaukee Brewers traded SP Garrett Stallings to the Houston Astros.",
       "player": {
-        "name": "Nathan Taylor",
+        "name": "Garrett Stallings",
         "posShortNames": "SP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "",
-        "scorerId": "078l0",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
+        "scorerId": "05142",
         "posIds": [
           "015"
         ],
@@ -33,238 +33,165 @@
       }
     },
     {
-      "displayDate": 1796144400000,
-      "teamId": "10130",
-      "id": "kp0qp00tmx4a7c3s",
-      "seq": 141607,
-      "desc": "The New York Yankees traded SS Jos\u00e9 Caballero to the Seattle Mariners.",
+      "displayDate": 1796230800000,
+      "teamId": "10105",
+      "id": "80uqf3pzmx5xt39m",
+      "seq": 141638,
+      "desc": "The Colorado Rockies traded SP Jeff Criswell to the Houston Astros.",
       "player": {
-        "name": "Jose Caballero",
-        "posShortNames": "SS,3B,RF",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eig_96_4.png",
-        "scorerId": "04eig",
-        "posIds": [
-          "005",
-          "004",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10030",
-      "id": "0btu8eclmx4a7d1x",
-      "seq": 141607,
-      "desc": "The Seattle Mariners traded RP Michael Rucker to the New York Yankees.",
-      "player": {
-        "name": "Michael Rucker",
-        "posShortNames": "RP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0429q_96_7.png",
-        "scorerId": "0429q",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10121",
-      "id": "cv2c19cnmx49d6cz",
-      "seq": 141606,
-      "desc": "Springs agreed to a one-year, $4 million contract with the Rays on Monday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Jeffrey Springs",
+        "name": "Jeff Criswell",
         "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mlr_96_10.png",
-        "scorerId": "04mlr",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
+        "scorerId": "05gx2",
         "posIds": [
           "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10090",
-      "id": "wxcmjkt4mx49d6b9",
-      "seq": 141605,
-      "desc": "Straw signed a one-year, $4.5 million contract with Kansas City on Monday, Ben Nicholson-Smith of Sportsnet.ca reports.",
-      "player": {
-        "name": "Myles Straw",
-        "posShortNames": "CF,LF,RF",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qqb_96_9.png",
-        "scorerId": "03qqb",
-        "posIds": [
-          "010",
-          "009",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10260",
-      "id": "c2tqmbszmx40pwrv",
-      "seq": 141604,
-      "desc": "Locklear was released by the Diamondbacks on Monday, Aaron Hughes of SI.com reports.",
-      "player": {
-        "name": "Tyler Locklear",
-        "posShortNames": "1B",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05xu8_96_2.png",
-        "scorerId": "05xu8",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10280",
-      "id": "m0k4rcj4mx40pwpu",
-      "seq": 141603,
-      "desc": "Hernandez signed a minor-league contract with the Diamondbacks on Monday, which includes an invitation to spring training, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Jonathan Hernandez",
-        "posShortNames": "RP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mgq_96_8.png",
-        "scorerId": "03mgq",
-        "posIds": [
-          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
         "icons": [
           {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
+            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
+            "typeId": "2"
           }
         ]
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10080",
-      "id": "eaudw74pmx3vc5wy",
-      "seq": 141601,
-      "desc": "The Phillies and Torres agreed to a one-year, $12 million contract Monday, Robert Murray of FanSided.com reports.",
+      "displayDate": 1796230800000,
+      "teamId": "10270",
+      "id": "h0kd7fqemx5p1flk",
+      "seq": 141637,
+      "desc": "The Houston Astros traded RP Charlie Weber to the Colorado Rockies.",
       "player": {
-        "name": "Gleyber Torres",
-        "posShortNames": "2B",
-        "teamShortName": "PHI",
-        "teamName": "Philadelphia Phillies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031t0_96_14.png",
-        "scorerId": "031t0",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10190",
-      "id": "81ijljxbmx3vc5vk",
-      "seq": 141600,
-      "desc": "The Nationals and Hearn agreed to a one-year, $2.5 million contract with a $2.75 million club option for 2028 on Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Taylor Hearn",
-        "posShortNames": "RP",
-        "teamShortName": "WSH",
-        "teamName": "Washington Nationals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02nc0_96_7.png",
-        "scorerId": "02nc0",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "anfwj8namx3vc5ui",
-      "seq": 141599,
-      "desc": "The Rays signed Boyd to a one-year, $13 million contract Monday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Matthew Boyd",
-        "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02n4s_96_14.png",
-        "scorerId": "02n4s",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10030",
-      "id": "8f3fakurmx3vc5t9",
-      "seq": 141598,
-      "desc": "The Yankee re-signed Blackburn to a two-year, $12 million contract Monday, Jorge Castillo of ESPN.com reports.",
-      "player": {
-        "name": "Paul Blackburn",
+        "name": "Charlie Weber",
         "posShortNames": "RP,SP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mwd_96_14.png",
-        "scorerId": "02mwd",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "076s1",
         "posIds": [
           "016",
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10300",
+      "id": "3978xv5bmx5gy18r",
+      "seq": 141629,
+      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
+      "player": {
+        "name": "Brendan Cellucci",
+        "posShortNames": "RP",
+        "teamShortName": "SF",
+        "teamName": "San Francisco Giants",
+        "headshotUrl": "",
+        "scorerId": "05191",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
         "icons": []
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10280",
-      "id": "3zgskk8kmx3vc5rv",
-      "seq": 141597,
-      "desc": "The Dodgers and Holmes agreed to a contract Monday, Katie Woo of The Athletic reports.",
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "e7si1sysmx5gy2xn",
+      "seq": 141629,
+      "desc": "The San Diego Padres traded RP Jeremiah Estrada to the Boston Red Sox.",
       "player": {
-        "name": "Clay Holmes",
+        "name": "Jeremiah Estrada",
+        "posShortNames": "RP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ehz_96_4.png",
+        "scorerId": "04ehz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "j597ir36mx5gcys5",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "player": {
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
-        "teamShortName": "LAD",
-        "teamName": "Los Angeles Dodgers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02bx4_96_13.png",
-        "scorerId": "02bx4",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06fzh",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "7cvck6ommx5gcyyl",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "player": {
+        "name": "Ryan Lynch",
+        "posShortNames": "SP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06uwr",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10050",
+      "id": "cpqd10mimx5gd0nw",
+      "seq": 141628,
+      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "player": {
+        "name": "Carson Seymour",
+        "posShortNames": "SP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
+        "scorerId": "05jqk",
         "posIds": [
           "015"
         ],
@@ -274,18 +201,60 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10030",
-      "id": "w548ogbwmx3vc5p7",
-      "seq": 141596,
-      "desc": "The Yankees claimed Abner off waivers from the Nationals on Monday.",
+      "displayDate": 1796230800000,
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
+      "seq": 141628,
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
       "player": {
-        "name": "Philip Abner",
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10190",
+      "id": "qy6llfycmx5o5ibk",
+      "seq": 141636,
+      "desc": "The Nationals designated Waldron for assignment Tuesday, Mark Zuckerman of NatsJournal.com reports.",
+      "player": {
+        "name": "Matt Waldron",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051e5_96_3.png",
+        "scorerId": "051e5",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "a6o4ik0wmx5jtwmi",
+      "seq": 141635,
+      "desc": "The Yankees designated Hanner for assignment Tuesday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Bradley Hanner",
         "posShortNames": "RP",
         "teamShortName": "NYY",
         "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uab_96_1.png",
-        "scorerId": "05uab",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051gc_96_1.png",
+        "scorerId": "051gc",
         "posIds": [
           "016"
         ],
@@ -300,16 +269,164 @@
       }
     },
     {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
+      "teamId": "10200",
+      "id": "bn9ixj3fmx5jtwku",
+      "seq": 141634,
+      "desc": "The Cubs designated Dean for assignment Tuesday.",
+      "player": {
+        "name": "Justin Dean",
+        "posShortNames": "CF,RF",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q01_96_4.png",
+        "scorerId": "04q01",
+        "posIds": [
+          "010",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10290",
+      "id": "uory6ysxmx5jtwj0",
+      "seq": 141633,
+      "desc": "Pivetta and the Nationals agreed to terms on a one-year, $10 million contract Tuesday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Nick Pivetta",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0316j_96_14.png",
+        "scorerId": "0316j",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10250",
+      "id": "30ljz33rmx5jtwh8",
+      "seq": 141632,
+      "desc": "The Cardinals designated Prieto for assignment Tuesday, Jeff Jones of the Belleville News-Democrat reports.",
+      "player": {
+        "name": "Cesar Prieto",
+        "posShortNames": "3B",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gdq_96_1.png",
+        "scorerId": "05gdq",
+        "posIds": [
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "oi9uj0yfmx5jtwfc",
+      "seq": 141631,
+      "desc": "The Brewers designated Stallings for assignment Tuesday, Adam McCalvy of MLB.com reports.",
+      "player": {
+        "name": "Garrett Stallings",
+        "posShortNames": "SP",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
+        "scorerId": "05142",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10290",
+      "id": "qqbw7mhwmx5jtwcu",
+      "seq": 141630,
+      "desc": "The Padres designated Workman for assignment Tuesday.",
+      "player": {
+        "name": "Gage Workman",
+        "posShortNames": "3B,SS",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "",
+        "scorerId": "04en9",
+        "posIds": [
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
       "teamId": "10060",
-      "id": "x4r6ao9wmx3r0j85",
-      "seq": 141595,
-      "desc": "The White Sox designated Nishida for assignment Monday.",
+      "id": "83qz7dp0mx5gcy1l",
+      "seq": 141628,
+      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
+      "player": {
+        "name": "Garrett Brewer",
+        "posShortNames": "RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "078tm",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "uihx4ui5mx5gd0wb",
+      "seq": 141628,
+      "desc": "The Chicago White Sox traded RF Rikuu Nishida to the Colorado Rockies.",
       "player": {
         "name": "Rikuu Nishida",
         "posShortNames": "RF,2B,LF",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
         "headshotUrl": "",
         "scorerId": "06gju",
         "posIds": [
@@ -328,204 +445,20 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10105",
-      "id": "l99i891emx3r0j76",
-      "seq": 141594,
-      "desc": "The Twins and Okert agreed to a one-year, $7 million contract with a club option for 2028 on Monday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Steven Okert",
-        "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02myt_96_11.png",
-        "scorerId": "02myt",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10100",
-      "id": "sups83fumx3r0j62",
-      "seq": 141593,
-      "desc": "The Twins and Bradley agreed to a five-year, $72 million contract extension Monday, Bobby Nightengale of the Minneapolis Star-Tribune reports.",
-      "player": {
-        "name": "Taj Bradley",
-        "posShortNames": "SP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr8_96_4.png",
-        "scorerId": "04pr8",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10270",
-      "id": "u6xalro5mx3r0j4s",
-      "seq": 141592,
-      "desc": "The Rangers claimed Harris off waivers from the Rockies on Monday.",
-      "player": {
-        "name": "Hayden Harris",
-        "posShortNames": "RP",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
-        "scorerId": "0664g",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "j9l0rkjimx3r0j3j",
-      "seq": 141591,
-      "desc": "The Rays and Rasmussen agreed to a three-year, $60 million contract extension Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Drew Rasmussen",
-        "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eee_96_9.png",
-        "scorerId": "04eee",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
       "teamId": "10121",
-      "id": "adlp11ukmx3r0j1t",
-      "seq": 141590,
-      "desc": "The Athletics designated Rock for assignment Monday.",
+      "id": "vjfcpzjgmx5fiai9",
+      "seq": 141627,
+      "desc": "The Athletics designated Cortes for assignment Tuesday.",
       "player": {
-        "name": "Joe Rock",
-        "posShortNames": "SP",
+        "name": "Carlos Cortes",
+        "posShortNames": "RF,LF",
         "teamShortName": "ATH",
         "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05tdd_96_2.png",
-        "scorerId": "05tdd",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0423c_96_1.png",
+        "scorerId": "0423c",
         "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10170",
-      "id": "aj32nfcemx3r0iza",
-      "seq": 141589,
-      "desc": "The Athletics claimed Stock off waivers from the Mets on Monday.",
-      "player": {
-        "name": "Robert Stock",
-        "posShortNames": "RP",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01shb_96_8.png",
-        "scorerId": "01shb",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10240",
-      "id": "6ceseb5tmx3mov2e",
-      "seq": 141588,
-      "desc": "The Pirates and Wong agreed to a one-year, $1.225 million contract Monday, Rob Bradford of WEEI.com reports.",
-      "player": {
-        "name": "Connor Wong",
-        "posShortNames": "C",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04efi_96_8.png",
-        "scorerId": "04efi",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10290",
-      "id": "ab83yxvcmx3mov1a",
-      "seq": 141587,
-      "desc": "The Pirates signed Sears to a one-year, $1.75 million contract Monday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "J.P. Sears",
-        "posShortNames": "SP",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eld_96_4.png",
-        "scorerId": "04eld",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10070",
-      "id": "nbosb1brmx3mouzy",
-      "seq": 141586,
-      "desc": "Atlanta claimed Tena off waivers from the Guardians on Monday, Francys Romero of BeisbolFR.com reports.",
-      "player": {
-        "name": "Jose Tena",
-        "posShortNames": "DH,2B,LF",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
-        "scorerId": "04sxv",
-        "posIds": [
-          "013",
-          "003",
+          "011",
           "009"
         ],
         "rookie": false,
@@ -534,131 +467,218 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10170",
-      "id": "6aep7rm3mx3mouyp",
-      "seq": 141585,
-      "desc": "The Mariners claimed Anderson off waivers from the Mets on Monday, Anthony DiComo of MLB.com reports.",
-      "player": {
-        "name": "Jack Anderson",
-        "posShortNames": "RP,SP",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "",
-        "scorerId": "060uk",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "z5ehyac2mx3mouxc",
-      "seq": 141584,
-      "desc": "The Reds and Sulser agreed to a one-year, $1.25 million contract Monday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-      "player": {
-        "name": "Cole Sulser",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031hc_96_10.png",
-        "scorerId": "031hc",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10020",
-      "id": "uo4fmyfsmx3mouvm",
-      "seq": 141583,
-      "desc": "The Athletics and Kiner-Falefa agreed to a one-year contract Monday, Martin Gallegos of MLB.com reports.",
-      "player": {
-        "name": "Isiah Kiner-Falefa",
-        "posShortNames": "2B",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031b3_96_12.png",
-        "scorerId": "031b3",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10260",
-      "id": "sm5kimnhmx3eg5ts",
-      "seq": 141582,
-      "desc": "The Marlins and Vargas agreed to a one-year, $3 million contract Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Ildemaro Vargas",
-        "posShortNames": "1B",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0433b_96_12.png",
-        "scorerId": "0433b",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
       "teamId": "10160",
-      "id": "zi5z3q6smx3eg5ql",
-      "seq": 141581,
-      "desc": "The Marlins and Sanoja agreed to a seven-year, $65 million contract extension Monday, Christina De Nicola of MLB.com reports.",
+      "id": "vogk9gc3mx5fiah7",
+      "seq": 141626,
+      "desc": "The Marlins designated Bidois for assignment Tuesday, Christina De Nicola of MLB.com reports.",
       "player": {
-        "name": "Javier Sanoja",
-        "posShortNames": "3B,2B,LF",
+        "name": "Brandan Bidois",
+        "posShortNames": "RP",
         "teamShortName": "MIA",
         "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs062ho_96_2.png",
-        "scorerId": "062ho",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ex9_96_1.png",
+        "scorerId": "06ex9",
         "posIds": [
-          "004",
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "sb1yq2ramx5fiafx",
+      "seq": 141625,
+      "desc": "Soroka signed a one-year, $16.5 million contract with the Brewers on Tuesday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Michael Soroka",
+        "posShortNames": "SP",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pjf_96_12.png",
+        "scorerId": "03pjf",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10200",
+      "id": "du9zxkhvmx5fiaei",
+      "seq": 141624,
+      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday and received an invitation to spring training, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Ethan Roberts",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pql_96_3.png",
+        "scorerId": "04pql",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10160",
+      "id": "5b2fxypymx5fiac1",
+      "seq": 141623,
+      "desc": "The Marlins designated Weston for assignment Tuesday.",
+      "player": {
+        "name": "Cameron Weston",
+        "posShortNames": "SP",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066b1_96_1.png",
+        "scorerId": "066b1",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10240",
+      "id": "fnzl6twvmx5b6mn4",
+      "seq": 141622,
+      "desc": "The Pirates designated Callihan for assignment Tuesday.",
+      "player": {
+        "name": "Tyler Callihan",
+        "posShortNames": "LF",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04y9i_96_1.png",
+        "scorerId": "04y9i",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10170",
+      "id": "qa6tz6v9mx5b6mm5",
+      "seq": 141621,
+      "desc": "The Mets designated Warren for assignment Tuesday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Austin Warren",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04prz_96_4.png",
+        "scorerId": "04prz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "ndr22lbomx5b6ml6",
+      "seq": 141620,
+      "desc": "The Rockies designated Castano for assignment Tuesday.",
+      "player": {
+        "name": "Blas Castano",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ak0_96_1.png",
+        "scorerId": "06ak0",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "4gdjr59tmx5b6mj9",
+      "seq": 141619,
+      "desc": "The Rockies acquired Nishida from the White Sox on Tuesday in exchange for Garrett Brewer, Thomas Harding of MLB.com reports.",
+      "player": {
+        "name": "Rikuu Nishida",
+        "posShortNames": "RF,2B,LF",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06gju",
+        "posIds": [
+          "011",
           "003",
           "009"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10080",
-      "id": "i5sm17lcmx2v4zex",
-      "seq": 141580,
-      "desc": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports.",
+      "displayDate": 1796144400000,
+      "teamId": "10090",
+      "id": "doqccec0mx5b6mi4",
+      "seq": 141618,
+      "desc": "The Royals designated Bivens for assignment Tuesday, Pete Grathoff of The Kansas City Star reports.",
       "player": {
-        "name": "Kenley Jansen",
+        "name": "Spencer Bivens",
         "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01svz_96_16.png",
-        "scorerId": "01svz",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06kvo_96_2.png",
+        "scorerId": "06kvo",
         "posIds": [
           "016"
         ],
@@ -668,20 +688,41 @@
       }
     },
     {
-      "displayDate": 1795971600000,
-      "teamId": "10150",
-      "id": "27a8lcuzmx2v4zdp",
-      "seq": 141579,
-      "desc": "The Mets signed Payamps to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "displayDate": 1796144400000,
+      "teamId": "10240",
+      "id": "tgdx5bydmx5b6mh7",
+      "seq": 141617,
+      "desc": "The Pirates acquired Hoffman from the Royals on Tuesday in exchange for Jack Brannigan.",
       "player": {
-        "name": "Joel Payamps",
+        "name": "Nolan Hoffman",
         "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aru_96_9.png",
-        "scorerId": "03aru",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr7_96_1.png",
+        "scorerId": "04pr7",
         "posIds": [
           "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10090",
+      "id": "x1nglxfbmx5b6mga",
+      "seq": 141616,
+      "desc": "The Pirates acquired Brannigan from the Royals on Tuesday in exchange for right-hander Nolan Hoffman.",
+      "player": {
+        "name": "Jack Brannigan",
+        "posShortNames": "SS",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0630j_96_1.png",
+        "scorerId": "0630j",
+        "posIds": [
+          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -696,18 +737,18 @@
   ],
   "mlbTransactions": [
     {
-      "displayDate": 1796144400000,
-      "teamId": "10030",
-      "id": "gvfavssomx4a7bg7",
-      "seq": 141607,
-      "desc": "The Seattle Mariners traded SP Nathan Taylor to the New York Yankees.",
+      "displayDate": 1796230800000,
+      "teamId": "10105",
+      "id": "aeog71bfmx5xsxgs",
+      "seq": 141638,
+      "desc": "The Milwaukee Brewers traded SP Garrett Stallings to the Houston Astros.",
       "player": {
-        "name": "Nathan Taylor",
+        "name": "Garrett Stallings",
         "posShortNames": "SP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "",
-        "scorerId": "078l0",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
+        "scorerId": "05142",
         "posIds": [
           "015"
         ],
@@ -722,238 +763,165 @@
       }
     },
     {
-      "displayDate": 1796144400000,
-      "teamId": "10130",
-      "id": "kp0qp00tmx4a7c3s",
-      "seq": 141607,
-      "desc": "The New York Yankees traded SS Jos\u00e9 Caballero to the Seattle Mariners.",
+      "displayDate": 1796230800000,
+      "teamId": "10105",
+      "id": "80uqf3pzmx5xt39m",
+      "seq": 141638,
+      "desc": "The Colorado Rockies traded SP Jeff Criswell to the Houston Astros.",
       "player": {
-        "name": "Jose Caballero",
-        "posShortNames": "SS,3B,RF",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eig_96_4.png",
-        "scorerId": "04eig",
-        "posIds": [
-          "005",
-          "004",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10030",
-      "id": "0btu8eclmx4a7d1x",
-      "seq": 141607,
-      "desc": "The Seattle Mariners traded RP Michael Rucker to the New York Yankees.",
-      "player": {
-        "name": "Michael Rucker",
-        "posShortNames": "RP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0429q_96_7.png",
-        "scorerId": "0429q",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10121",
-      "id": "cv2c19cnmx49d6cz",
-      "seq": 141606,
-      "desc": "Springs agreed to a one-year, $4 million contract with the Rays on Monday, Will Sammon of The Athletic reports.",
-      "player": {
-        "name": "Jeffrey Springs",
+        "name": "Jeff Criswell",
         "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04mlr_96_10.png",
-        "scorerId": "04mlr",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gx2_96_1.png",
+        "scorerId": "05gx2",
         "posIds": [
           "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10090",
-      "id": "wxcmjkt4mx49d6b9",
-      "seq": 141605,
-      "desc": "Straw signed a one-year, $4.5 million contract with Kansas City on Monday, Ben Nicholson-Smith of Sportsnet.ca reports.",
-      "player": {
-        "name": "Myles Straw",
-        "posShortNames": "CF,LF,RF",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03qqb_96_9.png",
-        "scorerId": "03qqb",
-        "posIds": [
-          "010",
-          "009",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10260",
-      "id": "c2tqmbszmx40pwrv",
-      "seq": 141604,
-      "desc": "Locklear was released by the Diamondbacks on Monday, Aaron Hughes of SI.com reports.",
-      "player": {
-        "name": "Tyler Locklear",
-        "posShortNames": "1B",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05xu8_96_2.png",
-        "scorerId": "05xu8",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10280",
-      "id": "m0k4rcj4mx40pwpu",
-      "seq": 141603,
-      "desc": "Hernandez signed a minor-league contract with the Diamondbacks on Monday, which includes an invitation to spring training, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Jonathan Hernandez",
-        "posShortNames": "RP",
-        "teamShortName": "ARI",
-        "teamName": "Arizona Diamondbacks",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03mgq_96_8.png",
-        "scorerId": "03mgq",
-        "posIds": [
-          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
         "icons": [
           {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
+            "tooltip": "Injured List - 15-day IL - Shoulder - Expected return Aug 17",
+            "typeId": "2"
           }
         ]
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10080",
-      "id": "eaudw74pmx3vc5wy",
-      "seq": 141601,
-      "desc": "The Phillies and Torres agreed to a one-year, $12 million contract Monday, Robert Murray of FanSided.com reports.",
+      "displayDate": 1796230800000,
+      "teamId": "10270",
+      "id": "h0kd7fqemx5p1flk",
+      "seq": 141637,
+      "desc": "The Houston Astros traded RP Charlie Weber to the Colorado Rockies.",
       "player": {
-        "name": "Gleyber Torres",
-        "posShortNames": "2B",
-        "teamShortName": "PHI",
-        "teamName": "Philadelphia Phillies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031t0_96_14.png",
-        "scorerId": "031t0",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10190",
-      "id": "81ijljxbmx3vc5vk",
-      "seq": 141600,
-      "desc": "The Nationals and Hearn agreed to a one-year, $2.5 million contract with a $2.75 million club option for 2028 on Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Taylor Hearn",
-        "posShortNames": "RP",
-        "teamShortName": "WSH",
-        "teamName": "Washington Nationals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02nc0_96_7.png",
-        "scorerId": "02nc0",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "anfwj8namx3vc5ui",
-      "seq": 141599,
-      "desc": "The Rays signed Boyd to a one-year, $13 million contract Monday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Matthew Boyd",
-        "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02n4s_96_14.png",
-        "scorerId": "02n4s",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10030",
-      "id": "8f3fakurmx3vc5t9",
-      "seq": 141598,
-      "desc": "The Yankee re-signed Blackburn to a two-year, $12 million contract Monday, Jorge Castillo of ESPN.com reports.",
-      "player": {
-        "name": "Paul Blackburn",
+        "name": "Charlie Weber",
         "posShortNames": "RP,SP",
-        "teamShortName": "NYY",
-        "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02mwd_96_14.png",
-        "scorerId": "02mwd",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "076s1",
         "posIds": [
           "016",
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10300",
+      "id": "3978xv5bmx5gy18r",
+      "seq": 141629,
+      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
+      "player": {
+        "name": "Brendan Cellucci",
+        "posShortNames": "RP",
+        "teamShortName": "SF",
+        "teamName": "San Francisco Giants",
+        "headshotUrl": "",
+        "scorerId": "05191",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
         "icons": []
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10280",
-      "id": "3zgskk8kmx3vc5rv",
-      "seq": 141597,
-      "desc": "The Dodgers and Holmes agreed to a contract Monday, Katie Woo of The Athletic reports.",
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "e7si1sysmx5gy2xn",
+      "seq": 141629,
+      "desc": "The San Diego Padres traded RP Jeremiah Estrada to the Boston Red Sox.",
       "player": {
-        "name": "Clay Holmes",
+        "name": "Jeremiah Estrada",
+        "posShortNames": "RP",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04ehz_96_4.png",
+        "scorerId": "04ehz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "j597ir36mx5gcys5",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "player": {
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
-        "teamShortName": "LAD",
-        "teamName": "Los Angeles Dodgers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02bx4_96_13.png",
-        "scorerId": "02bx4",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06fzh",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "7cvck6ommx5gcyyl",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "player": {
+        "name": "Ryan Lynch",
+        "posShortNames": "SP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06uwr",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10050",
+      "id": "cpqd10mimx5gd0nw",
+      "seq": 141628,
+      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "player": {
+        "name": "Carson Seymour",
+        "posShortNames": "SP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
+        "scorerId": "05jqk",
         "posIds": [
           "015"
         ],
@@ -963,18 +931,60 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10030",
-      "id": "w548ogbwmx3vc5p7",
-      "seq": 141596,
-      "desc": "The Yankees claimed Abner off waivers from the Nationals on Monday.",
+      "displayDate": 1796230800000,
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
+      "seq": 141628,
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
       "player": {
-        "name": "Philip Abner",
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10190",
+      "id": "qy6llfycmx5o5ibk",
+      "seq": 141636,
+      "desc": "The Nationals designated Waldron for assignment Tuesday, Mark Zuckerman of NatsJournal.com reports.",
+      "player": {
+        "name": "Matt Waldron",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051e5_96_3.png",
+        "scorerId": "051e5",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10030",
+      "id": "a6o4ik0wmx5jtwmi",
+      "seq": 141635,
+      "desc": "The Yankees designated Hanner for assignment Tuesday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Bradley Hanner",
         "posShortNames": "RP",
         "teamShortName": "NYY",
         "teamName": "New York Yankees",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05uab_96_1.png",
-        "scorerId": "05uab",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051gc_96_1.png",
+        "scorerId": "051gc",
         "posIds": [
           "016"
         ],
@@ -989,16 +999,164 @@
       }
     },
     {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
+      "teamId": "10200",
+      "id": "bn9ixj3fmx5jtwku",
+      "seq": 141634,
+      "desc": "The Cubs designated Dean for assignment Tuesday.",
+      "player": {
+        "name": "Justin Dean",
+        "posShortNames": "CF,RF",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q01_96_4.png",
+        "scorerId": "04q01",
+        "posIds": [
+          "010",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10290",
+      "id": "uory6ysxmx5jtwj0",
+      "seq": 141633,
+      "desc": "Pivetta and the Nationals agreed to terms on a one-year, $10 million contract Tuesday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Nick Pivetta",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0316j_96_14.png",
+        "scorerId": "0316j",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10250",
+      "id": "30ljz33rmx5jtwh8",
+      "seq": 141632,
+      "desc": "The Cardinals designated Prieto for assignment Tuesday, Jeff Jones of the Belleville News-Democrat reports.",
+      "player": {
+        "name": "Cesar Prieto",
+        "posShortNames": "3B",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gdq_96_1.png",
+        "scorerId": "05gdq",
+        "posIds": [
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "oi9uj0yfmx5jtwfc",
+      "seq": 141631,
+      "desc": "The Brewers designated Stallings for assignment Tuesday, Adam McCalvy of MLB.com reports.",
+      "player": {
+        "name": "Garrett Stallings",
+        "posShortNames": "SP",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
+        "scorerId": "05142",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10290",
+      "id": "qqbw7mhwmx5jtwcu",
+      "seq": 141630,
+      "desc": "The Padres designated Workman for assignment Tuesday.",
+      "player": {
+        "name": "Gage Workman",
+        "posShortNames": "3B,SS",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "",
+        "scorerId": "04en9",
+        "posIds": [
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
       "teamId": "10060",
-      "id": "x4r6ao9wmx3r0j85",
-      "seq": 141595,
-      "desc": "The White Sox designated Nishida for assignment Monday.",
+      "id": "83qz7dp0mx5gcy1l",
+      "seq": 141628,
+      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
+      "player": {
+        "name": "Garrett Brewer",
+        "posShortNames": "RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "078tm",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "uihx4ui5mx5gd0wb",
+      "seq": 141628,
+      "desc": "The Chicago White Sox traded RF Rikuu Nishida to the Colorado Rockies.",
       "player": {
         "name": "Rikuu Nishida",
         "posShortNames": "RF,2B,LF",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
         "headshotUrl": "",
         "scorerId": "06gju",
         "posIds": [
@@ -1017,204 +1175,20 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10105",
-      "id": "l99i891emx3r0j76",
-      "seq": 141594,
-      "desc": "The Twins and Okert agreed to a one-year, $7 million contract with a club option for 2028 on Monday, Jon Heyman of the New York Post reports.",
-      "player": {
-        "name": "Steven Okert",
-        "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs02myt_96_11.png",
-        "scorerId": "02myt",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10100",
-      "id": "sups83fumx3r0j62",
-      "seq": 141593,
-      "desc": "The Twins and Bradley agreed to a five-year, $72 million contract extension Monday, Bobby Nightengale of the Minneapolis Star-Tribune reports.",
-      "player": {
-        "name": "Taj Bradley",
-        "posShortNames": "SP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr8_96_4.png",
-        "scorerId": "04pr8",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10270",
-      "id": "u6xalro5mx3r0j4s",
-      "seq": 141592,
-      "desc": "The Rangers claimed Harris off waivers from the Rockies on Monday.",
-      "player": {
-        "name": "Hayden Harris",
-        "posShortNames": "RP",
-        "teamShortName": "TEX",
-        "teamName": "Texas Rangers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0664g_96_1.png",
-        "scorerId": "0664g",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "j9l0rkjimx3r0j3j",
-      "seq": 141591,
-      "desc": "The Rays and Rasmussen agreed to a three-year, $60 million contract extension Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Drew Rasmussen",
-        "posShortNames": "SP",
-        "teamShortName": "TB",
-        "teamName": "Tampa Bay Rays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eee_96_9.png",
-        "scorerId": "04eee",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
       "teamId": "10121",
-      "id": "adlp11ukmx3r0j1t",
-      "seq": 141590,
-      "desc": "The Athletics designated Rock for assignment Monday.",
+      "id": "vjfcpzjgmx5fiai9",
+      "seq": 141627,
+      "desc": "The Athletics designated Cortes for assignment Tuesday.",
       "player": {
-        "name": "Joe Rock",
-        "posShortNames": "SP",
+        "name": "Carlos Cortes",
+        "posShortNames": "RF,LF",
         "teamShortName": "ATH",
         "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05tdd_96_2.png",
-        "scorerId": "05tdd",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0423c_96_1.png",
+        "scorerId": "0423c",
         "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10170",
-      "id": "aj32nfcemx3r0iza",
-      "seq": 141589,
-      "desc": "The Athletics claimed Stock off waivers from the Mets on Monday.",
-      "player": {
-        "name": "Robert Stock",
-        "posShortNames": "RP",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01shb_96_8.png",
-        "scorerId": "01shb",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10240",
-      "id": "6ceseb5tmx3mov2e",
-      "seq": 141588,
-      "desc": "The Pirates and Wong agreed to a one-year, $1.225 million contract Monday, Rob Bradford of WEEI.com reports.",
-      "player": {
-        "name": "Connor Wong",
-        "posShortNames": "C",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04efi_96_8.png",
-        "scorerId": "04efi",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10290",
-      "id": "ab83yxvcmx3mov1a",
-      "seq": 141587,
-      "desc": "The Pirates signed Sears to a one-year, $1.75 million contract Monday, Mark Feinsand of MLB.com reports.",
-      "player": {
-        "name": "J.P. Sears",
-        "posShortNames": "SP",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04eld_96_4.png",
-        "scorerId": "04eld",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10070",
-      "id": "nbosb1brmx3mouzy",
-      "seq": 141586,
-      "desc": "Atlanta claimed Tena off waivers from the Guardians on Monday, Francys Romero of BeisbolFR.com reports.",
-      "player": {
-        "name": "Jose Tena",
-        "posShortNames": "DH,2B,LF",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04sxv_96_4.png",
-        "scorerId": "04sxv",
-        "posIds": [
-          "013",
-          "003",
+          "011",
           "009"
         ],
         "rookie": false,
@@ -1223,131 +1197,218 @@
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10170",
-      "id": "6aep7rm3mx3mouyp",
-      "seq": 141585,
-      "desc": "The Mariners claimed Anderson off waivers from the Mets on Monday, Anthony DiComo of MLB.com reports.",
-      "player": {
-        "name": "Jack Anderson",
-        "posShortNames": "RP,SP",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "",
-        "scorerId": "060uk",
-        "posIds": [
-          "016",
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10040",
-      "id": "z5ehyac2mx3mouxc",
-      "seq": 141584,
-      "desc": "The Reds and Sulser agreed to a one-year, $1.25 million contract Monday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
-      "player": {
-        "name": "Cole Sulser",
-        "posShortNames": "RP",
-        "teamShortName": "CIN",
-        "teamName": "Cincinnati Reds",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031hc_96_10.png",
-        "scorerId": "031hc",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10020",
-      "id": "uo4fmyfsmx3mouvm",
-      "seq": 141583,
-      "desc": "The Athletics and Kiner-Falefa agreed to a one-year contract Monday, Martin Gallegos of MLB.com reports.",
-      "player": {
-        "name": "Isiah Kiner-Falefa",
-        "posShortNames": "2B",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs031b3_96_12.png",
-        "scorerId": "031b3",
-        "posIds": [
-          "003"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
-      "teamId": "10260",
-      "id": "sm5kimnhmx3eg5ts",
-      "seq": 141582,
-      "desc": "The Marlins and Vargas agreed to a one-year, $3 million contract Monday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Ildemaro Vargas",
-        "posShortNames": "1B",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0433b_96_12.png",
-        "scorerId": "0433b",
-        "posIds": [
-          "002"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796058000000,
+      "displayDate": 1796144400000,
       "teamId": "10160",
-      "id": "zi5z3q6smx3eg5ql",
-      "seq": 141581,
-      "desc": "The Marlins and Sanoja agreed to a seven-year, $65 million contract extension Monday, Christina De Nicola of MLB.com reports.",
+      "id": "vogk9gc3mx5fiah7",
+      "seq": 141626,
+      "desc": "The Marlins designated Bidois for assignment Tuesday, Christina De Nicola of MLB.com reports.",
       "player": {
-        "name": "Javier Sanoja",
-        "posShortNames": "3B,2B,LF",
+        "name": "Brandan Bidois",
+        "posShortNames": "RP",
         "teamShortName": "MIA",
         "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs062ho_96_2.png",
-        "scorerId": "062ho",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ex9_96_1.png",
+        "scorerId": "06ex9",
         "posIds": [
-          "004",
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "sb1yq2ramx5fiafx",
+      "seq": 141625,
+      "desc": "Soroka signed a one-year, $16.5 million contract with the Brewers on Tuesday, Jeff Passan of ESPN.com reports.",
+      "player": {
+        "name": "Michael Soroka",
+        "posShortNames": "SP",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pjf_96_12.png",
+        "scorerId": "03pjf",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10200",
+      "id": "du9zxkhvmx5fiaei",
+      "seq": 141624,
+      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday and received an invitation to spring training, Robert Murray of FanSided.com reports.",
+      "player": {
+        "name": "Ethan Roberts",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pql_96_3.png",
+        "scorerId": "04pql",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10160",
+      "id": "5b2fxypymx5fiac1",
+      "seq": 141623,
+      "desc": "The Marlins designated Weston for assignment Tuesday.",
+      "player": {
+        "name": "Cameron Weston",
+        "posShortNames": "SP",
+        "teamShortName": "MIA",
+        "teamName": "Miami Marlins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066b1_96_1.png",
+        "scorerId": "066b1",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10240",
+      "id": "fnzl6twvmx5b6mn4",
+      "seq": 141622,
+      "desc": "The Pirates designated Callihan for assignment Tuesday.",
+      "player": {
+        "name": "Tyler Callihan",
+        "posShortNames": "LF",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04y9i_96_1.png",
+        "scorerId": "04y9i",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10170",
+      "id": "qa6tz6v9mx5b6mm5",
+      "seq": 141621,
+      "desc": "The Mets designated Warren for assignment Tuesday, Joel Sherman of the New York Post reports.",
+      "player": {
+        "name": "Austin Warren",
+        "posShortNames": "RP",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04prz_96_4.png",
+        "scorerId": "04prz",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "ndr22lbomx5b6ml6",
+      "seq": 141620,
+      "desc": "The Rockies designated Castano for assignment Tuesday.",
+      "player": {
+        "name": "Blas Castano",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ak0_96_1.png",
+        "scorerId": "06ak0",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10270",
+      "id": "4gdjr59tmx5b6mj9",
+      "seq": 141619,
+      "desc": "The Rockies acquired Nishida from the White Sox on Tuesday in exchange for Garrett Brewer, Thomas Harding of MLB.com reports.",
+      "player": {
+        "name": "Rikuu Nishida",
+        "posShortNames": "RF,2B,LF",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06gju",
+        "posIds": [
+          "011",
           "003",
           "009"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
-      "displayDate": 1796058000000,
-      "teamId": "10080",
-      "id": "i5sm17lcmx2v4zex",
-      "seq": 141580,
-      "desc": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports.",
+      "displayDate": 1796144400000,
+      "teamId": "10090",
+      "id": "doqccec0mx5b6mi4",
+      "seq": 141618,
+      "desc": "The Royals designated Bivens for assignment Tuesday, Pete Grathoff of The Kansas City Star reports.",
       "player": {
-        "name": "Kenley Jansen",
+        "name": "Spencer Bivens",
         "posShortNames": "RP",
-        "teamShortName": "DET",
-        "teamName": "Detroit Tigers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs01svz_96_16.png",
-        "scorerId": "01svz",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06kvo_96_2.png",
+        "scorerId": "06kvo",
         "posIds": [
           "016"
         ],
@@ -1357,20 +1418,41 @@
       }
     },
     {
-      "displayDate": 1795971600000,
-      "teamId": "10150",
-      "id": "27a8lcuzmx2v4zdp",
-      "seq": 141579,
-      "desc": "The Mets signed Payamps to a minor-league contract Sunday, Jon Heyman of the New York Post reports.",
+      "displayDate": 1796144400000,
+      "teamId": "10240",
+      "id": "tgdx5bydmx5b6mh7",
+      "seq": 141617,
+      "desc": "The Pirates acquired Hoffman from the Royals on Tuesday in exchange for Jack Brannigan.",
       "player": {
-        "name": "Joel Payamps",
+        "name": "Nolan Hoffman",
         "posShortNames": "RP",
-        "teamShortName": "ATL",
-        "teamName": "Atlanta Braves",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03aru_96_9.png",
-        "scorerId": "03aru",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr7_96_1.png",
+        "scorerId": "04pr7",
         "posIds": [
           "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10090",
+      "id": "x1nglxfbmx5b6mga",
+      "seq": 141616,
+      "desc": "The Pirates acquired Brannigan from the Royals on Tuesday in exchange for right-hander Nolan Hoffman.",
+      "player": {
+        "name": "Jack Brannigan",
+        "posShortNames": "SS",
+        "teamShortName": "KC",
+        "teamName": "Kansas City Royals",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0630j_96_1.png",
+        "scorerId": "0630j",
+        "posIds": [
+          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
