@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T14:47:27.238008Z",
+  "lastUpdated": "2026-12-03T19:13:38.790572Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -87,27 +87,6 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10300",
-      "id": "3978xv5bmx5gy18r",
-      "seq": 141629,
-      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
-      "player": {
-        "name": "Brendan Cellucci",
-        "posShortNames": "RP",
-        "teamShortName": "SF",
-        "teamName": "San Francisco Giants",
-        "headshotUrl": "",
-        "scorerId": "05191",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796230800000,
       "teamId": "10020",
       "id": "e7si1sysmx5gy2xn",
       "seq": 141629,
@@ -129,28 +108,65 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10020",
-      "id": "j597ir36mx5gcys5",
-      "seq": 141628,
-      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "teamId": "10300",
+      "id": "3978xv5bmx5gy18r",
+      "seq": 141629,
+      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
       "player": {
-        "name": "Kannon Kemp",
-        "posShortNames": "SP",
-        "teamShortName": "BOS",
-        "teamName": "Boston Red Sox",
+        "name": "Brendan Cellucci",
+        "posShortNames": "RP",
+        "teamShortName": "SF",
+        "teamName": "San Francisco Giants",
         "headshotUrl": "",
-        "scorerId": "06fzh",
+        "scorerId": "05191",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
+      "seq": 141628,
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
+      "player": {
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10050",
+      "id": "cpqd10mimx5gd0nw",
+      "seq": 141628,
+      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "player": {
+        "name": "Carson Seymour",
+        "posShortNames": "SP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
+        "scorerId": "05jqk",
         "posIds": [
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
+        "icons": []
       }
     },
     {
@@ -181,44 +197,55 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10050",
-      "id": "cpqd10mimx5gd0nw",
+      "teamId": "10020",
+      "id": "j597ir36mx5gcys5",
       "seq": 141628,
-      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
       "player": {
-        "name": "Carson Seymour",
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
-        "scorerId": "05jqk",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06fzh",
         "posIds": [
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
-      "displayDate": 1796230800000,
-      "teamId": "10290",
-      "id": "ygj1q4p2mx5gd1cc",
-      "seq": 141628,
-      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "elg7xbf0mx6ejxsw",
+      "seq": 141639,
+      "desc": "The Houston Astros traded C Luis De Leon to the Milwaukee Brewers.",
       "player": {
-        "name": "Jarren Duran",
-        "posShortNames": "LF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
-        "scorerId": "04pst",
+        "name": "Luis De Leon",
+        "posShortNames": "C,1B",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06y9p",
         "posIds": [
-          "009"
+          "001",
+          "002"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
@@ -392,32 +419,6 @@
     },
     {
       "displayDate": 1796144400000,
-      "teamId": "10060",
-      "id": "83qz7dp0mx5gcy1l",
-      "seq": 141628,
-      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
-      "player": {
-        "name": "Garrett Brewer",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "078tm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
       "teamId": "10270",
       "id": "uihx4ui5mx5gd0wb",
       "seq": 141628,
@@ -433,6 +434,32 @@
           "011",
           "003",
           "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10060",
+      "id": "83qz7dp0mx5gcy1l",
+      "seq": 141628,
+      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
+      "player": {
+        "name": "Garrett Brewer",
+        "posShortNames": "RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "078tm",
+        "posIds": [
+          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -515,10 +542,10 @@
     },
     {
       "displayDate": 1796144400000,
-      "teamId": "10200",
+      "teamId": "10170",
       "id": "du9zxkhvmx5fiaei",
       "seq": 141624,
-      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday and received an invitation to spring training, Robert Murray of FanSided.com reports.",
+      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday that includes an invitation to spring training, Robert Murray of FanSided.com reports.",
       "player": {
         "name": "Ethan Roberts",
         "posShortNames": "RP",
@@ -706,32 +733,6 @@
         "rookie": false,
         "minorsEligible": false,
         "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10090",
-      "id": "x1nglxfbmx5b6mga",
-      "seq": 141616,
-      "desc": "The Pirates acquired Brannigan from the Royals on Tuesday in exchange for right-hander Nolan Hoffman.",
-      "player": {
-        "name": "Jack Brannigan",
-        "posShortNames": "SS",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0630j_96_1.png",
-        "scorerId": "0630j",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
       }
     }
   ],
@@ -817,27 +818,6 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10300",
-      "id": "3978xv5bmx5gy18r",
-      "seq": 141629,
-      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
-      "player": {
-        "name": "Brendan Cellucci",
-        "posShortNames": "RP",
-        "teamShortName": "SF",
-        "teamName": "San Francisco Giants",
-        "headshotUrl": "",
-        "scorerId": "05191",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796230800000,
       "teamId": "10020",
       "id": "e7si1sysmx5gy2xn",
       "seq": 141629,
@@ -859,28 +839,65 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10020",
-      "id": "j597ir36mx5gcys5",
-      "seq": 141628,
-      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "teamId": "10300",
+      "id": "3978xv5bmx5gy18r",
+      "seq": 141629,
+      "desc": "The Toronto Blue Jays traded RP Brendan Cellucci to the San Francisco Giants.",
       "player": {
-        "name": "Kannon Kemp",
-        "posShortNames": "SP",
-        "teamShortName": "BOS",
-        "teamName": "Boston Red Sox",
+        "name": "Brendan Cellucci",
+        "posShortNames": "RP",
+        "teamShortName": "SF",
+        "teamName": "San Francisco Giants",
         "headshotUrl": "",
-        "scorerId": "06fzh",
+        "scorerId": "05191",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
+      "seq": 141628,
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
+      "player": {
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10050",
+      "id": "cpqd10mimx5gd0nw",
+      "seq": 141628,
+      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "player": {
+        "name": "Carson Seymour",
+        "posShortNames": "SP",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
+        "scorerId": "05jqk",
         "posIds": [
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
+        "icons": []
       }
     },
     {
@@ -911,44 +928,55 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10050",
-      "id": "cpqd10mimx5gd0nw",
+      "teamId": "10020",
+      "id": "j597ir36mx5gcys5",
       "seq": 141628,
-      "desc": "The San Francisco Giants traded SP Carson Seymour to the Toronto Blue Jays.",
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
       "player": {
-        "name": "Carson Seymour",
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05jqk_96_1.png",
-        "scorerId": "05jqk",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "06fzh",
         "posIds": [
           "015"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
-      "displayDate": 1796230800000,
-      "teamId": "10290",
-      "id": "ygj1q4p2mx5gd1cc",
-      "seq": 141628,
-      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
+      "displayDate": 1796144400000,
+      "teamId": "10230",
+      "id": "elg7xbf0mx6ejxsw",
+      "seq": 141639,
+      "desc": "The Houston Astros traded C Luis De Leon to the Milwaukee Brewers.",
       "player": {
-        "name": "Jarren Duran",
-        "posShortNames": "LF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
-        "scorerId": "04pst",
+        "name": "Luis De Leon",
+        "posShortNames": "C,1B",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06y9p",
         "posIds": [
-          "009"
+          "001",
+          "002"
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
       }
     },
     {
@@ -1122,32 +1150,6 @@
     },
     {
       "displayDate": 1796144400000,
-      "teamId": "10060",
-      "id": "83qz7dp0mx5gcy1l",
-      "seq": 141628,
-      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
-      "player": {
-        "name": "Garrett Brewer",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "078tm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
       "teamId": "10270",
       "id": "uihx4ui5mx5gd0wb",
       "seq": 141628,
@@ -1163,6 +1165,32 @@
           "011",
           "003",
           "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796144400000,
+      "teamId": "10060",
+      "id": "83qz7dp0mx5gcy1l",
+      "seq": 141628,
+      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
+      "player": {
+        "name": "Garrett Brewer",
+        "posShortNames": "RP",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "078tm",
+        "posIds": [
+          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1245,10 +1273,10 @@
     },
     {
       "displayDate": 1796144400000,
-      "teamId": "10200",
+      "teamId": "10170",
       "id": "du9zxkhvmx5fiaei",
       "seq": 141624,
-      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday and received an invitation to spring training, Robert Murray of FanSided.com reports.",
+      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday that includes an invitation to spring training, Robert Murray of FanSided.com reports.",
       "player": {
         "name": "Ethan Roberts",
         "posShortNames": "RP",
@@ -1436,32 +1464,6 @@
         "rookie": false,
         "minorsEligible": false,
         "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10090",
-      "id": "x1nglxfbmx5b6mga",
-      "seq": 141616,
-      "desc": "The Pirates acquired Brannigan from the Royals on Tuesday in exchange for right-hander Nolan Hoffman.",
-      "player": {
-        "name": "Jack Brannigan",
-        "posShortNames": "SS",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0630j_96_1.png",
-        "scorerId": "0630j",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
       }
     }
   ],
