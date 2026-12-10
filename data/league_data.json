@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T09:06:31.492849Z",
+  "lastUpdated": "2026-12-10T02:09:40.099006Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -7,6 +7,481 @@
   "seasonStats": {},
   "transactions": [
     {
+      "displayDate": 1796835600000,
+      "teamId": "10170",
+      "id": "fba7avx7mxgwhxri",
+      "seq": 141642,
+      "desc": "The New York Mets selected CF Mark Coley II in the Rule 5 draft.",
+      "player": {
+        "name": "Mark Coley II",
+        "posShortNames": "RF,CF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "",
+        "scorerId": "06hpy",
+        "posIds": [
+          "011",
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10110",
+      "id": "mrxr2fujmxgwhxl7",
+      "seq": 141642,
+      "desc": "The Los Angeles Angels selected RP Michael Perez in the Rule 5 draft.",
+      "player": {
+        "name": "Michael Perez",
+        "posShortNames": "RP",
+        "teamShortName": "LAA",
+        "teamName": "Los Angeles Angels",
+        "headshotUrl": "",
+        "scorerId": "06tn8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10130",
+      "id": "vd9gfsl4mxgwhzyl",
+      "seq": 141642,
+      "desc": "The Seattle Mariners selected LF Andy Garriola in the Rule 5 draft.",
+      "player": {
+        "name": "Andy Garriola",
+        "posShortNames": "LF,CF,RF",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "066j9",
+        "posIds": [
+          "009",
+          "010",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10105",
+      "id": "2nz28882mxgwhxve",
+      "seq": 141642,
+      "desc": "The Houston Astros selected SP Garrett McDaniels in the Rule 5 draft.",
+      "player": {
+        "name": "Garrett McDaniels",
+        "posShortNames": "SP",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "",
+        "scorerId": "06qyw",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10100",
+      "id": "um7oi3ismxgwhys3",
+      "seq": 141642,
+      "desc": "The Minnesota Twins selected SP Trent Sellers in the Rule 5 draft.",
+      "player": {
+        "name": "Trent Sellers",
+        "posShortNames": "SP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "",
+        "scorerId": "06hf2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10020",
+      "id": "04vwf46ymxgwhyxu",
+      "seq": 141642,
+      "desc": "The Boston Red Sox selected RP Christian Ruebeck in the Rule 5 draft.",
+      "player": {
+        "name": "Christian Ruebeck",
+        "posShortNames": "RP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "0665u",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10070",
+      "id": "ad9wvn00mxgwhzlo",
+      "seq": 141642,
+      "desc": "The Cleveland Guardians selected RP Geoffrey Gilbert in the Rule 5 draft.",
+      "player": {
+        "name": "Geoffrey Gilbert",
+        "posShortNames": "RP",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "",
+        "scorerId": "066ln",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10070",
+      "id": "2d69hh5imxgwhzsp",
+      "seq": 141642,
+      "desc": "The Houston Astros traded RP Michael Knorr to the Cleveland Guardians.",
+      "player": {
+        "name": "Michael Knorr",
+        "posShortNames": "RP",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "",
+        "scorerId": "0630a",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10210",
+      "id": "cltpgubbmxgwhxfo",
+      "seq": 141642,
+      "desc": "The Cincinnati Reds selected CF Jack Hurley in the Rule 5 draft.",
+      "player": {
+        "name": "Jack Hurley",
+        "posShortNames": "LF,CF",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "",
+        "scorerId": "060u1",
+        "posIds": [
+          "009",
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10150",
+      "id": "dieswcncmxgwhyks",
+      "seq": 141642,
+      "desc": "The Atlanta Braves selected SS Justin Johnson in the Rule 5 draft.",
+      "player": {
+        "name": "Justin Johnson",
+        "posShortNames": "2B,SS",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "",
+        "scorerId": "06dqu",
+        "posIds": [
+          "003",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10020",
+      "id": "3m54mp21mxgwhy9v",
+      "seq": 141642,
+      "desc": "The Boston Red Sox selected SP Jack Choate in the Rule 5 draft.",
+      "player": {
+        "name": "Jack Choate",
+        "posShortNames": "RP,SP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "066cx",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "3uakz7yxmxgnn6c2",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected RP David Bracho in the Rule 5 draft.",
+      "player": {
+        "name": "David Bracho",
+        "posShortNames": "RP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "075kw",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "94gocpzumxgnn60t",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SS Casey Yamauchi in the Rule 5 draft.",
+      "player": {
+        "name": "Casey Yamauchi",
+        "posShortNames": "SS",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06hj2",
+        "posIds": [
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "2nwbx81zmxgnn5sl",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected RP Oscar Rayo in the Rule 5 draft.",
+      "player": {
+        "name": "Oscar Rayo",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06ftu",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "o5ino1n2mxgnn6nk",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SS Christian Olivo in the Rule 5 draft.",
+      "player": {
+        "name": "Christian Olivo",
+        "posShortNames": "SS",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "05y49",
+        "posIds": [
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "pt30schamxgnn5x9",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SP Zach Messinger in the Rule 5 draft.",
+      "player": {
+        "name": "Zach Messinger",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "05y71",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "0n96iup7mxgnn6sb",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected RP Jonas Uzcategui in the Rule 5 draft.",
+      "player": {
+        "name": "Jonas Uzcategui",
+        "posShortNames": "RP,SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "076sa",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "pui5n0j1mxgnn67k",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected SP LJ McDonough in the Rule 5 draft.",
+      "player": {
+        "name": "LJ McDonough",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "06gj2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
       "displayDate": 1796230800000,
       "teamId": "10105",
       "id": "aeog71bfmx5xsxgs",
@@ -129,27 +604,6 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10290",
-      "id": "ygj1q4p2mx5gd1cc",
-      "seq": 141628,
-      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
-      "player": {
-        "name": "Jarren Duran",
-        "posShortNames": "LF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
-        "scorerId": "04pst",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796230800000,
       "teamId": "10050",
       "id": "cpqd10mimx5gd0nw",
       "seq": 141628,
@@ -172,16 +626,16 @@
     {
       "displayDate": 1796230800000,
       "teamId": "10020",
-      "id": "7cvck6ommx5gcyyl",
+      "id": "j597ir36mx5gcys5",
       "seq": 141628,
-      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
       "player": {
-        "name": "Ryan Lynch",
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
         "teamShortName": "BOS",
         "teamName": "Boston Red Sox",
         "headshotUrl": "",
-        "scorerId": "06uwr",
+        "scorerId": "06fzh",
         "posIds": [
           "015"
         ],
@@ -197,17 +651,38 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10020",
-      "id": "j597ir36mx5gcys5",
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
       "seq": 141628,
-      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
       "player": {
-        "name": "Kannon Kemp",
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "7cvck6ommx5gcyyl",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "player": {
+        "name": "Ryan Lynch",
         "posShortNames": "SP",
         "teamShortName": "BOS",
         "teamName": "Boston Red Sox",
         "headshotUrl": "",
-        "scorerId": "06fzh",
+        "scorerId": "06uwr",
         "posIds": [
           "015"
         ],
@@ -293,451 +768,486 @@
             "typeId": "4"
           }
         ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10200",
-      "id": "bn9ixj3fmx5jtwku",
-      "seq": 141634,
-      "desc": "The Cubs designated Dean for assignment Tuesday.",
-      "player": {
-        "name": "Justin Dean",
-        "posShortNames": "CF,RF",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q01_96_4.png",
-        "scorerId": "04q01",
-        "posIds": [
-          "010",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10290",
-      "id": "uory6ysxmx5jtwj0",
-      "seq": 141633,
-      "desc": "Pivetta and the Nationals agreed to terms on a one-year, $10 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Nick Pivetta",
-        "posShortNames": "SP",
-        "teamShortName": "WSH",
-        "teamName": "Washington Nationals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0316j_96_14.png",
-        "scorerId": "0316j",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10250",
-      "id": "30ljz33rmx5jtwh8",
-      "seq": 141632,
-      "desc": "The Cardinals designated Prieto for assignment Tuesday, Jeff Jones of the Belleville News-Democrat reports.",
-      "player": {
-        "name": "Cesar Prieto",
-        "posShortNames": "3B",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gdq_96_1.png",
-        "scorerId": "05gdq",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10230",
-      "id": "oi9uj0yfmx5jtwfc",
-      "seq": 141631,
-      "desc": "The Brewers designated Stallings for assignment Tuesday, Adam McCalvy of MLB.com reports.",
-      "player": {
-        "name": "Garrett Stallings",
-        "posShortNames": "SP",
-        "teamShortName": "HOU",
-        "teamName": "Houston Astros",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
-        "scorerId": "05142",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10290",
-      "id": "qqbw7mhwmx5jtwcu",
-      "seq": 141630,
-      "desc": "The Padres designated Workman for assignment Tuesday.",
-      "player": {
-        "name": "Gage Workman",
-        "posShortNames": "3B,SS",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "",
-        "scorerId": "04en9",
-        "posIds": [
-          "004",
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "uihx4ui5mx5gd0wb",
-      "seq": 141628,
-      "desc": "The Chicago White Sox traded RF Rikuu Nishida to the Colorado Rockies.",
-      "player": {
-        "name": "Rikuu Nishida",
-        "posShortNames": "RF,2B,LF",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "",
-        "scorerId": "06gju",
-        "posIds": [
-          "011",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10060",
-      "id": "83qz7dp0mx5gcy1l",
-      "seq": 141628,
-      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
-      "player": {
-        "name": "Garrett Brewer",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "078tm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10121",
-      "id": "vjfcpzjgmx5fiai9",
-      "seq": 141627,
-      "desc": "The Athletics designated Cortes for assignment Tuesday.",
-      "player": {
-        "name": "Carlos Cortes",
-        "posShortNames": "RF,LF",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0423c_96_1.png",
-        "scorerId": "0423c",
-        "posIds": [
-          "011",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10160",
-      "id": "vogk9gc3mx5fiah7",
-      "seq": 141626,
-      "desc": "The Marlins designated Bidois for assignment Tuesday, Christina De Nicola of MLB.com reports.",
-      "player": {
-        "name": "Brandan Bidois",
-        "posShortNames": "RP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ex9_96_1.png",
-        "scorerId": "06ex9",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10230",
-      "id": "sb1yq2ramx5fiafx",
-      "seq": 141625,
-      "desc": "Soroka signed a one-year, $16.5 million contract with the Brewers on Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Michael Soroka",
-        "posShortNames": "SP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pjf_96_12.png",
-        "scorerId": "03pjf",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10170",
-      "id": "du9zxkhvmx5fiaei",
-      "seq": 141624,
-      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday that includes an invitation to spring training, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Ethan Roberts",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pql_96_3.png",
-        "scorerId": "04pql",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10160",
-      "id": "5b2fxypymx5fiac1",
-      "seq": 141623,
-      "desc": "The Marlins designated Weston for assignment Tuesday.",
-      "player": {
-        "name": "Cameron Weston",
-        "posShortNames": "SP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066b1_96_1.png",
-        "scorerId": "066b1",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10240",
-      "id": "fnzl6twvmx5b6mn4",
-      "seq": 141622,
-      "desc": "The Pirates designated Callihan for assignment Tuesday.",
-      "player": {
-        "name": "Tyler Callihan",
-        "posShortNames": "LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04y9i_96_1.png",
-        "scorerId": "04y9i",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10170",
-      "id": "qa6tz6v9mx5b6mm5",
-      "seq": 141621,
-      "desc": "The Mets designated Warren for assignment Tuesday, Joel Sherman of the New York Post reports.",
-      "player": {
-        "name": "Austin Warren",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04prz_96_4.png",
-        "scorerId": "04prz",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "ndr22lbomx5b6ml6",
-      "seq": 141620,
-      "desc": "The Rockies designated Castano for assignment Tuesday.",
-      "player": {
-        "name": "Blas Castano",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ak0_96_1.png",
-        "scorerId": "06ak0",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "4gdjr59tmx5b6mj9",
-      "seq": 141619,
-      "desc": "The Rockies acquired Nishida from the White Sox on Tuesday in exchange for Garrett Brewer, Thomas Harding of MLB.com reports.",
-      "player": {
-        "name": "Rikuu Nishida",
-        "posShortNames": "RF,2B,LF",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "",
-        "scorerId": "06gju",
-        "posIds": [
-          "011",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10090",
-      "id": "doqccec0mx5b6mi4",
-      "seq": 141618,
-      "desc": "The Royals designated Bivens for assignment Tuesday, Pete Grathoff of The Kansas City Star reports.",
-      "player": {
-        "name": "Spencer Bivens",
-        "posShortNames": "RP",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06kvo_96_2.png",
-        "scorerId": "06kvo",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10240",
-      "id": "tgdx5bydmx5b6mh7",
-      "seq": 141617,
-      "desc": "The Pirates acquired Hoffman from the Royals on Tuesday in exchange for Jack Brannigan.",
-      "player": {
-        "name": "Nolan Hoffman",
-        "posShortNames": "RP",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr7_96_1.png",
-        "scorerId": "04pr7",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
       }
     }
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1796835600000,
+      "teamId": "10170",
+      "id": "fba7avx7mxgwhxri",
+      "seq": 141642,
+      "desc": "The New York Mets selected CF Mark Coley II in the Rule 5 draft.",
+      "player": {
+        "name": "Mark Coley II",
+        "posShortNames": "RF,CF",
+        "teamShortName": "NYM",
+        "teamName": "New York Mets",
+        "headshotUrl": "",
+        "scorerId": "06hpy",
+        "posIds": [
+          "011",
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10110",
+      "id": "mrxr2fujmxgwhxl7",
+      "seq": 141642,
+      "desc": "The Los Angeles Angels selected RP Michael Perez in the Rule 5 draft.",
+      "player": {
+        "name": "Michael Perez",
+        "posShortNames": "RP",
+        "teamShortName": "LAA",
+        "teamName": "Los Angeles Angels",
+        "headshotUrl": "",
+        "scorerId": "06tn8",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10130",
+      "id": "vd9gfsl4mxgwhzyl",
+      "seq": 141642,
+      "desc": "The Seattle Mariners selected LF Andy Garriola in the Rule 5 draft.",
+      "player": {
+        "name": "Andy Garriola",
+        "posShortNames": "LF,CF,RF",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "066j9",
+        "posIds": [
+          "009",
+          "010",
+          "011"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10105",
+      "id": "2nz28882mxgwhxve",
+      "seq": 141642,
+      "desc": "The Houston Astros selected SP Garrett McDaniels in the Rule 5 draft.",
+      "player": {
+        "name": "Garrett McDaniels",
+        "posShortNames": "SP",
+        "teamShortName": "HOU",
+        "teamName": "Houston Astros",
+        "headshotUrl": "",
+        "scorerId": "06qyw",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10100",
+      "id": "um7oi3ismxgwhys3",
+      "seq": 141642,
+      "desc": "The Minnesota Twins selected SP Trent Sellers in the Rule 5 draft.",
+      "player": {
+        "name": "Trent Sellers",
+        "posShortNames": "SP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "",
+        "scorerId": "06hf2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10020",
+      "id": "04vwf46ymxgwhyxu",
+      "seq": 141642,
+      "desc": "The Boston Red Sox selected RP Christian Ruebeck in the Rule 5 draft.",
+      "player": {
+        "name": "Christian Ruebeck",
+        "posShortNames": "RP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "0665u",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10070",
+      "id": "ad9wvn00mxgwhzlo",
+      "seq": 141642,
+      "desc": "The Cleveland Guardians selected RP Geoffrey Gilbert in the Rule 5 draft.",
+      "player": {
+        "name": "Geoffrey Gilbert",
+        "posShortNames": "RP",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "",
+        "scorerId": "066ln",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10070",
+      "id": "2d69hh5imxgwhzsp",
+      "seq": 141642,
+      "desc": "The Houston Astros traded RP Michael Knorr to the Cleveland Guardians.",
+      "player": {
+        "name": "Michael Knorr",
+        "posShortNames": "RP",
+        "teamShortName": "CLE",
+        "teamName": "Cleveland Guardians",
+        "headshotUrl": "",
+        "scorerId": "0630a",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10210",
+      "id": "cltpgubbmxgwhxfo",
+      "seq": 141642,
+      "desc": "The Cincinnati Reds selected CF Jack Hurley in the Rule 5 draft.",
+      "player": {
+        "name": "Jack Hurley",
+        "posShortNames": "LF,CF",
+        "teamShortName": "CIN",
+        "teamName": "Cincinnati Reds",
+        "headshotUrl": "",
+        "scorerId": "060u1",
+        "posIds": [
+          "009",
+          "010"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10150",
+      "id": "dieswcncmxgwhyks",
+      "seq": 141642,
+      "desc": "The Atlanta Braves selected SS Justin Johnson in the Rule 5 draft.",
+      "player": {
+        "name": "Justin Johnson",
+        "posShortNames": "2B,SS",
+        "teamShortName": "ATL",
+        "teamName": "Atlanta Braves",
+        "headshotUrl": "",
+        "scorerId": "06dqu",
+        "posIds": [
+          "003",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10020",
+      "id": "3m54mp21mxgwhy9v",
+      "seq": 141642,
+      "desc": "The Boston Red Sox selected SP Jack Choate in the Rule 5 draft.",
+      "player": {
+        "name": "Jack Choate",
+        "posShortNames": "RP,SP",
+        "teamShortName": "BOS",
+        "teamName": "Boston Red Sox",
+        "headshotUrl": "",
+        "scorerId": "066cx",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "3uakz7yxmxgnn6c2",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected RP David Bracho in the Rule 5 draft.",
+      "player": {
+        "name": "David Bracho",
+        "posShortNames": "RP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "075kw",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "94gocpzumxgnn60t",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SS Casey Yamauchi in the Rule 5 draft.",
+      "player": {
+        "name": "Casey Yamauchi",
+        "posShortNames": "SS",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06hj2",
+        "posIds": [
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "2nwbx81zmxgnn5sl",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected RP Oscar Rayo in the Rule 5 draft.",
+      "player": {
+        "name": "Oscar Rayo",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "06ftu",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "o5ino1n2mxgnn6nk",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SS Christian Olivo in the Rule 5 draft.",
+      "player": {
+        "name": "Christian Olivo",
+        "posShortNames": "SS",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "05y49",
+        "posIds": [
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10270",
+      "id": "pt30schamxgnn5x9",
+      "seq": 141641,
+      "desc": "The Colorado Rockies selected SP Zach Messinger in the Rule 5 draft.",
+      "player": {
+        "name": "Zach Messinger",
+        "posShortNames": "RP",
+        "teamShortName": "COL",
+        "teamName": "Colorado Rockies",
+        "headshotUrl": "",
+        "scorerId": "05y71",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "0n96iup7mxgnn6sb",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected RP Jonas Uzcategui in the Rule 5 draft.",
+      "player": {
+        "name": "Jonas Uzcategui",
+        "posShortNames": "RP,SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "076sa",
+        "posIds": [
+          "016",
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796835600000,
+      "teamId": "10190",
+      "id": "pui5n0j1mxgnn67k",
+      "seq": 141641,
+      "desc": "The Washington Nationals selected SP LJ McDonough in the Rule 5 draft.",
+      "player": {
+        "name": "LJ McDonough",
+        "posShortNames": "SP",
+        "teamShortName": "WSH",
+        "teamName": "Washington Nationals",
+        "headshotUrl": "",
+        "scorerId": "06gj2",
+        "posIds": [
+          "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
       "displayDate": 1796230800000,
       "teamId": "10105",
       "id": "aeog71bfmx5xsxgs",
@@ -860,27 +1370,6 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10290",
-      "id": "ygj1q4p2mx5gd1cc",
-      "seq": 141628,
-      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
-      "player": {
-        "name": "Jarren Duran",
-        "posShortNames": "LF",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
-        "scorerId": "04pst",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796230800000,
       "teamId": "10050",
       "id": "cpqd10mimx5gd0nw",
       "seq": 141628,
@@ -903,16 +1392,16 @@
     {
       "displayDate": 1796230800000,
       "teamId": "10020",
-      "id": "7cvck6ommx5gcyyl",
+      "id": "j597ir36mx5gcys5",
       "seq": 141628,
-      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
       "player": {
-        "name": "Ryan Lynch",
+        "name": "Kannon Kemp",
         "posShortNames": "SP",
         "teamShortName": "BOS",
         "teamName": "Boston Red Sox",
         "headshotUrl": "",
-        "scorerId": "06uwr",
+        "scorerId": "06fzh",
         "posIds": [
           "015"
         ],
@@ -928,17 +1417,38 @@
     },
     {
       "displayDate": 1796230800000,
-      "teamId": "10020",
-      "id": "j597ir36mx5gcys5",
+      "teamId": "10290",
+      "id": "ygj1q4p2mx5gd1cc",
       "seq": 141628,
-      "desc": "The San Diego Padres traded SP Kannon Kemp to the Boston Red Sox.",
+      "desc": "The Boston Red Sox traded LF Jarren Duran to the San Diego Padres.",
       "player": {
-        "name": "Kannon Kemp",
+        "name": "Jarren Duran",
+        "posShortNames": "LF",
+        "teamShortName": "SD",
+        "teamName": "San Diego Padres",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pst_96_8.png",
+        "scorerId": "04pst",
+        "posIds": [
+          "009"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": []
+      }
+    },
+    {
+      "displayDate": 1796230800000,
+      "teamId": "10020",
+      "id": "7cvck6ommx5gcyyl",
+      "seq": 141628,
+      "desc": "The San Diego Padres traded SP Ryan Lynch to the Boston Red Sox.",
+      "player": {
+        "name": "Ryan Lynch",
         "posShortNames": "SP",
         "teamShortName": "BOS",
         "teamName": "Boston Red Sox",
         "headshotUrl": "",
-        "scorerId": "06fzh",
+        "scorerId": "06uwr",
         "posIds": [
           "015"
         ],
@@ -1024,446 +1534,6 @@
             "typeId": "4"
           }
         ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10200",
-      "id": "bn9ixj3fmx5jtwku",
-      "seq": 141634,
-      "desc": "The Cubs designated Dean for assignment Tuesday.",
-      "player": {
-        "name": "Justin Dean",
-        "posShortNames": "CF,RF",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04q01_96_4.png",
-        "scorerId": "04q01",
-        "posIds": [
-          "010",
-          "011"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10290",
-      "id": "uory6ysxmx5jtwj0",
-      "seq": 141633,
-      "desc": "Pivetta and the Nationals agreed to terms on a one-year, $10 million contract Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Nick Pivetta",
-        "posShortNames": "SP",
-        "teamShortName": "WSH",
-        "teamName": "Washington Nationals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0316j_96_14.png",
-        "scorerId": "0316j",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10250",
-      "id": "30ljz33rmx5jtwh8",
-      "seq": 141632,
-      "desc": "The Cardinals designated Prieto for assignment Tuesday, Jeff Jones of the Belleville News-Democrat reports.",
-      "player": {
-        "name": "Cesar Prieto",
-        "posShortNames": "3B",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05gdq_96_1.png",
-        "scorerId": "05gdq",
-        "posIds": [
-          "004"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10230",
-      "id": "oi9uj0yfmx5jtwfc",
-      "seq": 141631,
-      "desc": "The Brewers designated Stallings for assignment Tuesday, Adam McCalvy of MLB.com reports.",
-      "player": {
-        "name": "Garrett Stallings",
-        "posShortNames": "SP",
-        "teamShortName": "HOU",
-        "teamName": "Houston Astros",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs05142_96_1.png",
-        "scorerId": "05142",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10290",
-      "id": "qqbw7mhwmx5jtwcu",
-      "seq": 141630,
-      "desc": "The Padres designated Workman for assignment Tuesday.",
-      "player": {
-        "name": "Gage Workman",
-        "posShortNames": "3B,SS",
-        "teamShortName": "SD",
-        "teamName": "San Diego Padres",
-        "headshotUrl": "",
-        "scorerId": "04en9",
-        "posIds": [
-          "004",
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "uihx4ui5mx5gd0wb",
-      "seq": 141628,
-      "desc": "The Chicago White Sox traded RF Rikuu Nishida to the Colorado Rockies.",
-      "player": {
-        "name": "Rikuu Nishida",
-        "posShortNames": "RF,2B,LF",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "",
-        "scorerId": "06gju",
-        "posIds": [
-          "011",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10060",
-      "id": "83qz7dp0mx5gcy1l",
-      "seq": 141628,
-      "desc": "The Colorado Rockies traded RP Garrett Brewer to the Chicago White Sox.",
-      "player": {
-        "name": "Garrett Brewer",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "078tm",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10121",
-      "id": "vjfcpzjgmx5fiai9",
-      "seq": 141627,
-      "desc": "The Athletics designated Cortes for assignment Tuesday.",
-      "player": {
-        "name": "Carlos Cortes",
-        "posShortNames": "RF,LF",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0423c_96_1.png",
-        "scorerId": "0423c",
-        "posIds": [
-          "011",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10160",
-      "id": "vogk9gc3mx5fiah7",
-      "seq": 141626,
-      "desc": "The Marlins designated Bidois for assignment Tuesday, Christina De Nicola of MLB.com reports.",
-      "player": {
-        "name": "Brandan Bidois",
-        "posShortNames": "RP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ex9_96_1.png",
-        "scorerId": "06ex9",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10230",
-      "id": "sb1yq2ramx5fiafx",
-      "seq": 141625,
-      "desc": "Soroka signed a one-year, $16.5 million contract with the Brewers on Tuesday, Jeff Passan of ESPN.com reports.",
-      "player": {
-        "name": "Michael Soroka",
-        "posShortNames": "SP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs03pjf_96_12.png",
-        "scorerId": "03pjf",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10170",
-      "id": "du9zxkhvmx5fiaei",
-      "seq": 141624,
-      "desc": "Roberts signed a minor-league contract with the Mets on Tuesday that includes an invitation to spring training, Robert Murray of FanSided.com reports.",
-      "player": {
-        "name": "Ethan Roberts",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pql_96_3.png",
-        "scorerId": "04pql",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10160",
-      "id": "5b2fxypymx5fiac1",
-      "seq": 141623,
-      "desc": "The Marlins designated Weston for assignment Tuesday.",
-      "player": {
-        "name": "Cameron Weston",
-        "posShortNames": "SP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs066b1_96_1.png",
-        "scorerId": "066b1",
-        "posIds": [
-          "015"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10240",
-      "id": "fnzl6twvmx5b6mn4",
-      "seq": 141622,
-      "desc": "The Pirates designated Callihan for assignment Tuesday.",
-      "player": {
-        "name": "Tyler Callihan",
-        "posShortNames": "LF",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04y9i_96_1.png",
-        "scorerId": "04y9i",
-        "posIds": [
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10170",
-      "id": "qa6tz6v9mx5b6mm5",
-      "seq": 141621,
-      "desc": "The Mets designated Warren for assignment Tuesday, Joel Sherman of the New York Post reports.",
-      "player": {
-        "name": "Austin Warren",
-        "posShortNames": "RP",
-        "teamShortName": "NYM",
-        "teamName": "New York Mets",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04prz_96_4.png",
-        "scorerId": "04prz",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "ndr22lbomx5b6ml6",
-      "seq": 141620,
-      "desc": "The Rockies designated Castano for assignment Tuesday.",
-      "player": {
-        "name": "Blas Castano",
-        "posShortNames": "RP",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06ak0_96_1.png",
-        "scorerId": "06ak0",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10270",
-      "id": "4gdjr59tmx5b6mj9",
-      "seq": 141619,
-      "desc": "The Rockies acquired Nishida from the White Sox on Tuesday in exchange for Garrett Brewer, Thomas Harding of MLB.com reports.",
-      "player": {
-        "name": "Rikuu Nishida",
-        "posShortNames": "RF,2B,LF",
-        "teamShortName": "COL",
-        "teamName": "Colorado Rockies",
-        "headshotUrl": "",
-        "scorerId": "06gju",
-        "posIds": [
-          "011",
-          "003",
-          "009"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10090",
-      "id": "doqccec0mx5b6mi4",
-      "seq": 141618,
-      "desc": "The Royals designated Bivens for assignment Tuesday, Pete Grathoff of The Kansas City Star reports.",
-      "player": {
-        "name": "Spencer Bivens",
-        "posShortNames": "RP",
-        "teamShortName": "KC",
-        "teamName": "Kansas City Royals",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs06kvo_96_2.png",
-        "scorerId": "06kvo",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
-      }
-    },
-    {
-      "displayDate": 1796144400000,
-      "teamId": "10240",
-      "id": "tgdx5bydmx5b6mh7",
-      "seq": 141617,
-      "desc": "The Pirates acquired Hoffman from the Royals on Tuesday in exchange for Jack Brannigan.",
-      "player": {
-        "name": "Nolan Hoffman",
-        "posShortNames": "RP",
-        "teamShortName": "PIT",
-        "teamName": "Pittsburgh Pirates",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs04pr7_96_1.png",
-        "scorerId": "04pr7",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": []
       }
     }
   ],
