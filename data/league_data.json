@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T21:49:52.829235Z",
+  "lastUpdated": "2026-12-11T13:15:54.606017Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -384,8 +384,8 @@
       "player": {
         "name": "Brett Banks",
         "posShortNames": "RP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
+        "teamShortName": "(N/A)",
+        "teamName": "Not on a team",
         "headshotUrl": "",
         "scorerId": "06fuk",
         "posIds": [
@@ -393,7 +393,12 @@
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Inactive",
+            "typeId": "7"
+          }
+        ]
       }
     },
     {
@@ -1169,8 +1174,8 @@
       "player": {
         "name": "Brett Banks",
         "posShortNames": "RP",
-        "teamShortName": "MIA",
-        "teamName": "Miami Marlins",
+        "teamShortName": "(N/A)",
+        "teamName": "Not on a team",
         "headshotUrl": "",
         "scorerId": "06fuk",
         "posIds": [
@@ -1178,7 +1183,12 @@
         ],
         "rookie": false,
         "minorsEligible": false,
-        "icons": []
+        "icons": [
+          {
+            "tooltip": "Inactive",
+            "typeId": "7"
+          }
+        ]
       }
     },
     {
