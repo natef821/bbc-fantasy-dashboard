@@ -1,11 +1,64 @@
 {
-  "lastUpdated": "2026-12-11T13:15:54.606017Z",
+  "lastUpdated": "2026-12-12T09:03:36.337910Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
   "schedule": {},
   "seasonStats": {},
   "transactions": [
+    {
+      "displayDate": 1797008400000,
+      "teamId": "10240",
+      "id": "5w42ltlfmxjx5n9b",
+      "seq": 141645,
+      "desc": "The Chicago Cubs traded RP Zac Leigh to the Pittsburgh Pirates.",
+      "player": {
+        "name": "Zac Leigh",
+        "posShortNames": "RP",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "",
+        "scorerId": "05y9i",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1797008400000,
+      "teamId": "10200",
+      "id": "084rea4umxjx5n1x",
+      "seq": 141645,
+      "desc": "The Pittsburgh Pirates traded SS Javier Rivas to the Chicago Cubs.",
+      "player": {
+        "name": "Javier Rivas",
+        "posShortNames": "SS,3B",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
+        "headshotUrl": "",
+        "scorerId": "05ity",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
     {
       "displayDate": 1796922000000,
       "teamId": "10105",
@@ -34,73 +87,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10130",
-      "id": "4c7vdghemxhei54v",
+      "teamId": "10250",
+      "id": "v0j1fapzmxheiavc",
       "seq": 141644,
-      "desc": "The Seattle Mariners selected RP Tyler Owens in the Rule 5 draft.",
+      "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
       "player": {
-        "name": "Tyler Owens",
+        "name": "Jonathan Jimenez",
         "posShortNames": "RP",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051a6_96_1.png",
-        "scorerId": "051a6",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "",
+        "scorerId": "0766d",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Injured List - 7-day IL - Hip",
-            "typeId": "2"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10230",
-      "id": "0v3x22bbmxhei4to",
-      "seq": 141644,
-      "desc": "The Milwaukee Brewers selected RP Connor Fenlong in the Rule 5 draft.",
-      "player": {
-        "name": "Connor Fenlong",
-        "posShortNames": "RP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "",
-        "scorerId": "06hhe",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10050",
-      "id": "1do1zy2rmxhei4e9",
-      "seq": 141644,
-      "desc": "The Toronto Blue Jays selected SS Oswaldo Osorio in the Rule 5 draft.",
-      "player": {
-        "name": "Oswaldo Osorio",
-        "posShortNames": "1B,3B,SS",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "061z0",
-        "posIds": [
-          "002",
-          "004",
-          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -166,17 +165,45 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10250",
-      "id": "v0j1fapzmxheiavc",
+      "teamId": "10050",
+      "id": "1do1zy2rmxhei4e9",
       "seq": 141644,
-      "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
+      "desc": "The Toronto Blue Jays selected SS Oswaldo Osorio in the Rule 5 draft.",
       "player": {
-        "name": "Jonathan Jimenez",
-        "posShortNames": "RP",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
+        "name": "Oswaldo Osorio",
+        "posShortNames": "1B,3B,SS",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
         "headshotUrl": "",
-        "scorerId": "0766d",
+        "scorerId": "061z0",
+        "posIds": [
+          "002",
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10230",
+      "id": "0v3x22bbmxhei4to",
+      "seq": 141644,
+      "desc": "The Milwaukee Brewers selected RP Connor Fenlong in the Rule 5 draft.",
+      "player": {
+        "name": "Connor Fenlong",
+        "posShortNames": "RP",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06hhe",
         "posIds": [
           "016"
         ],
@@ -186,6 +213,32 @@
           {
             "tooltip": "Minor Leagues",
             "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10130",
+      "id": "4c7vdghemxhei54v",
+      "seq": 141644,
+      "desc": "The Seattle Mariners selected RP Tyler Owens in the Rule 5 draft.",
+      "player": {
+        "name": "Tyler Owens",
+        "posShortNames": "RP",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051a6_96_1.png",
+        "scorerId": "051a6",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Injured List - 7-day IL - Hip",
+            "typeId": "2"
           }
         ]
       }
@@ -246,32 +299,6 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10230",
-      "id": "18m01mqlmxhei8vs",
-      "seq": 141644,
-      "desc": "The Milwaukee Brewers selected C Luis Caicuto in the Rule 5 draft.",
-      "player": {
-        "name": "Luis Caicuto",
-        "posShortNames": "C",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "",
-        "scorerId": "06rl5",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
       "teamId": "10070",
       "id": "nycpy55wmxheibat",
       "seq": 141644,
@@ -285,6 +312,32 @@
         "scorerId": "06y00",
         "posIds": [
           "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10230",
+      "id": "18m01mqlmxhei8vs",
+      "seq": 141644,
+      "desc": "The Milwaukee Brewers selected C Luis Caicuto in the Rule 5 draft.",
+      "player": {
+        "name": "Luis Caicuto",
+        "posShortNames": "C",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06rl5",
+        "posIds": [
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -325,45 +378,21 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10110",
-      "id": "7byzq121mxh5d1l2",
+      "teamId": "10100",
+      "id": "psrjxuf7mxh5cu5y",
       "seq": 141643,
-      "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
+      "desc": "The Minnesota Twins selected 1B Chris Meyers in the Rule 5 draft.",
       "player": {
-        "name": "Daniel Keaney",
-        "posShortNames": "RP",
-        "teamShortName": "LAA",
-        "teamName": "Los Angeles Angels",
+        "name": "Chris Meyers",
+        "posShortNames": "LF,1B,RF",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
         "headshotUrl": "",
-        "scorerId": "06mmq",
+        "scorerId": "05yd8",
         "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10200",
-      "id": "sg9a3qwzmxh5d0qp",
-      "seq": 141643,
-      "desc": "The Chicago Cubs selected C Connor Charping in the Rule 5 draft.",
-      "player": {
-        "name": "Connor Charping",
-        "posShortNames": "C",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "",
-        "scorerId": "0669x",
-        "posIds": [
-          "001"
+          "009",
+          "002",
+          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -507,47 +536,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "nmxfy1xzmxh5ctzo",
+      "teamId": "10110",
+      "id": "7byzq121mxh5d1l2",
       "seq": 141643,
-      "desc": "The Minnesota Twins selected RP Kelly Austin in the Rule 5 draft.",
+      "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
       "player": {
-        "name": "Kelly Austin",
+        "name": "Daniel Keaney",
         "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
+        "teamShortName": "LAA",
+        "teamName": "Los Angeles Angels",
         "headshotUrl": "",
-        "scorerId": "06hhl",
+        "scorerId": "06mmq",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "psrjxuf7mxh5cu5y",
-      "seq": 141643,
-      "desc": "The Minnesota Twins selected 1B Chris Meyers in the Rule 5 draft.",
-      "player": {
-        "name": "Chris Meyers",
-        "posShortNames": "LF,1B,RF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "",
-        "scorerId": "05yd8",
-        "posIds": [
-          "009",
-          "002",
-          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -588,97 +589,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10180",
-      "id": "io7fa6kpmxh5cwe6",
+      "teamId": "10200",
+      "id": "sg9a3qwzmxh5d0qp",
       "seq": 141643,
-      "desc": "The Philadelphia Phillies selected RP Danny Watson in the Rule 5 draft.",
+      "desc": "The Chicago Cubs selected C Connor Charping in the Rule 5 draft.",
       "player": {
-        "name": "Danny Watson",
-        "posShortNames": "RP",
-        "teamShortName": "PHI",
-        "teamName": "Philadelphia Phillies",
+        "name": "Connor Charping",
+        "posShortNames": "C",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
         "headshotUrl": "",
-        "scorerId": "06dpy",
+        "scorerId": "0669x",
         "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10060",
-      "id": "qw4gjl3omxh5d1g5",
-      "seq": 141643,
-      "desc": "The Chicago White Sox selected RP Juanmi Vasquez in the Rule 5 draft.",
-      "player": {
-        "name": "Juanmi Vasquez",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "075l8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10130",
-      "id": "s4p8vbpumxh5czpw",
-      "seq": 141643,
-      "desc": "The Seattle Mariners selected SS E.J. Exposito in the Rule 5 draft.",
-      "player": {
-        "name": "E.J. Exposito",
-        "posShortNames": "SS",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "",
-        "scorerId": "066je",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10121",
-      "id": "6i3hqjs2mxh5cvy2",
-      "seq": 141643,
-      "desc": "The  Athletics selected RP Gleiner Diaz in the Rule 5 draft.",
-      "player": {
-        "name": "Gleiner Diaz",
-        "posShortNames": "RP",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "",
-        "scorerId": "06rs3",
-        "posIds": [
-          "016"
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -703,6 +626,32 @@
         "teamName": "Tampa Bay Rays",
         "headshotUrl": "",
         "scorerId": "06hpv",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10100",
+      "id": "25wf91knmxh5cyv3",
+      "seq": 141643,
+      "desc": "The Minnesota Twins selected RP Matt Pushard in the Rule 5 draft.",
+      "player": {
+        "name": "Matt Pushard",
+        "posShortNames": "RP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0665x_96_1.png",
+        "scorerId": "0665x",
         "posIds": [
           "016"
         ],
@@ -744,17 +693,17 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "25wf91knmxh5cyv3",
+      "teamId": "10060",
+      "id": "qw4gjl3omxh5d1g5",
       "seq": 141643,
-      "desc": "The Minnesota Twins selected RP Matt Pushard in the Rule 5 draft.",
+      "desc": "The Chicago White Sox selected RP Juanmi Vasquez in the Rule 5 draft.",
       "player": {
-        "name": "Matt Pushard",
+        "name": "Juanmi Vasquez",
         "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0665x_96_1.png",
-        "scorerId": "0665x",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "075l8",
         "posIds": [
           "016"
         ],
@@ -770,19 +719,71 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10200",
-      "id": "wu79xyi7mxh5cvhj",
+      "teamId": "10180",
+      "id": "io7fa6kpmxh5cwe6",
       "seq": 141643,
-      "desc": "The Chicago Cubs selected RP Naoel Mejia in the Rule 5 draft.",
+      "desc": "The Philadelphia Phillies selected RP Danny Watson in the Rule 5 draft.",
       "player": {
-        "name": "Naoel Mejia",
+        "name": "Danny Watson",
         "posShortNames": "RP",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
+        "teamShortName": "PHI",
+        "teamName": "Philadelphia Phillies",
         "headshotUrl": "",
-        "scorerId": "06uls",
+        "scorerId": "06dpy",
         "posIds": [
           "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10121",
+      "id": "6i3hqjs2mxh5cvy2",
+      "seq": 141643,
+      "desc": "The  Athletics selected RP Gleiner Diaz in the Rule 5 draft.",
+      "player": {
+        "name": "Gleiner Diaz",
+        "posShortNames": "RP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "",
+        "scorerId": "06rs3",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10130",
+      "id": "s4p8vbpumxh5czpw",
+      "seq": 141643,
+      "desc": "The Seattle Mariners selected SS E.J. Exposito in the Rule 5 draft.",
+      "player": {
+        "name": "E.J. Exposito",
+        "posShortNames": "SS",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "066je",
+        "posIds": [
+          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -797,6 +798,59 @@
   ],
   "mlbTransactions": [
     {
+      "displayDate": 1797008400000,
+      "teamId": "10240",
+      "id": "5w42ltlfmxjx5n9b",
+      "seq": 141645,
+      "desc": "The Chicago Cubs traded RP Zac Leigh to the Pittsburgh Pirates.",
+      "player": {
+        "name": "Zac Leigh",
+        "posShortNames": "RP",
+        "teamShortName": "PIT",
+        "teamName": "Pittsburgh Pirates",
+        "headshotUrl": "",
+        "scorerId": "05y9i",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1797008400000,
+      "teamId": "10200",
+      "id": "084rea4umxjx5n1x",
+      "seq": 141645,
+      "desc": "The Pittsburgh Pirates traded SS Javier Rivas to the Chicago Cubs.",
+      "player": {
+        "name": "Javier Rivas",
+        "posShortNames": "SS,3B",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
+        "headshotUrl": "",
+        "scorerId": "05ity",
+        "posIds": [
+          "005",
+          "004"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
       "displayDate": 1796922000000,
       "teamId": "10105",
       "id": "puqth3o3mxheiaaq",
@@ -824,73 +878,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10130",
-      "id": "4c7vdghemxhei54v",
+      "teamId": "10250",
+      "id": "v0j1fapzmxheiavc",
       "seq": 141644,
-      "desc": "The Seattle Mariners selected RP Tyler Owens in the Rule 5 draft.",
+      "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
       "player": {
-        "name": "Tyler Owens",
+        "name": "Jonathan Jimenez",
         "posShortNames": "RP",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051a6_96_1.png",
-        "scorerId": "051a6",
+        "teamShortName": "STL",
+        "teamName": "St. Louis Cardinals",
+        "headshotUrl": "",
+        "scorerId": "0766d",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Injured List - 7-day IL - Hip",
-            "typeId": "2"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10230",
-      "id": "0v3x22bbmxhei4to",
-      "seq": 141644,
-      "desc": "The Milwaukee Brewers selected RP Connor Fenlong in the Rule 5 draft.",
-      "player": {
-        "name": "Connor Fenlong",
-        "posShortNames": "RP",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "",
-        "scorerId": "06hhe",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10050",
-      "id": "1do1zy2rmxhei4e9",
-      "seq": 141644,
-      "desc": "The Toronto Blue Jays selected SS Oswaldo Osorio in the Rule 5 draft.",
-      "player": {
-        "name": "Oswaldo Osorio",
-        "posShortNames": "1B,3B,SS",
-        "teamShortName": "TOR",
-        "teamName": "Toronto Blue Jays",
-        "headshotUrl": "",
-        "scorerId": "061z0",
-        "posIds": [
-          "002",
-          "004",
-          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -956,17 +956,45 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10250",
-      "id": "v0j1fapzmxheiavc",
+      "teamId": "10050",
+      "id": "1do1zy2rmxhei4e9",
       "seq": 141644,
-      "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
+      "desc": "The Toronto Blue Jays selected SS Oswaldo Osorio in the Rule 5 draft.",
       "player": {
-        "name": "Jonathan Jimenez",
-        "posShortNames": "RP",
-        "teamShortName": "STL",
-        "teamName": "St. Louis Cardinals",
+        "name": "Oswaldo Osorio",
+        "posShortNames": "1B,3B,SS",
+        "teamShortName": "TOR",
+        "teamName": "Toronto Blue Jays",
         "headshotUrl": "",
-        "scorerId": "0766d",
+        "scorerId": "061z0",
+        "posIds": [
+          "002",
+          "004",
+          "005"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10230",
+      "id": "0v3x22bbmxhei4to",
+      "seq": 141644,
+      "desc": "The Milwaukee Brewers selected RP Connor Fenlong in the Rule 5 draft.",
+      "player": {
+        "name": "Connor Fenlong",
+        "posShortNames": "RP",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06hhe",
         "posIds": [
           "016"
         ],
@@ -976,6 +1004,32 @@
           {
             "tooltip": "Minor Leagues",
             "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10130",
+      "id": "4c7vdghemxhei54v",
+      "seq": 141644,
+      "desc": "The Seattle Mariners selected RP Tyler Owens in the Rule 5 draft.",
+      "player": {
+        "name": "Tyler Owens",
+        "posShortNames": "RP",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs051a6_96_1.png",
+        "scorerId": "051a6",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Injured List - 7-day IL - Hip",
+            "typeId": "2"
           }
         ]
       }
@@ -1036,32 +1090,6 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10230",
-      "id": "18m01mqlmxhei8vs",
-      "seq": 141644,
-      "desc": "The Milwaukee Brewers selected C Luis Caicuto in the Rule 5 draft.",
-      "player": {
-        "name": "Luis Caicuto",
-        "posShortNames": "C",
-        "teamShortName": "MIL",
-        "teamName": "Milwaukee Brewers",
-        "headshotUrl": "",
-        "scorerId": "06rl5",
-        "posIds": [
-          "001"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
       "teamId": "10070",
       "id": "nycpy55wmxheibat",
       "seq": 141644,
@@ -1075,6 +1103,32 @@
         "scorerId": "06y00",
         "posIds": [
           "015"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10230",
+      "id": "18m01mqlmxhei8vs",
+      "seq": 141644,
+      "desc": "The Milwaukee Brewers selected C Luis Caicuto in the Rule 5 draft.",
+      "player": {
+        "name": "Luis Caicuto",
+        "posShortNames": "C",
+        "teamShortName": "MIL",
+        "teamName": "Milwaukee Brewers",
+        "headshotUrl": "",
+        "scorerId": "06rl5",
+        "posIds": [
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1115,45 +1169,21 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10110",
-      "id": "7byzq121mxh5d1l2",
+      "teamId": "10100",
+      "id": "psrjxuf7mxh5cu5y",
       "seq": 141643,
-      "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
+      "desc": "The Minnesota Twins selected 1B Chris Meyers in the Rule 5 draft.",
       "player": {
-        "name": "Daniel Keaney",
-        "posShortNames": "RP",
-        "teamShortName": "LAA",
-        "teamName": "Los Angeles Angels",
+        "name": "Chris Meyers",
+        "posShortNames": "LF,1B,RF",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
         "headshotUrl": "",
-        "scorerId": "06mmq",
+        "scorerId": "05yd8",
         "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10200",
-      "id": "sg9a3qwzmxh5d0qp",
-      "seq": 141643,
-      "desc": "The Chicago Cubs selected C Connor Charping in the Rule 5 draft.",
-      "player": {
-        "name": "Connor Charping",
-        "posShortNames": "C",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
-        "headshotUrl": "",
-        "scorerId": "0669x",
-        "posIds": [
-          "001"
+          "009",
+          "002",
+          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1297,47 +1327,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "nmxfy1xzmxh5ctzo",
+      "teamId": "10110",
+      "id": "7byzq121mxh5d1l2",
       "seq": 141643,
-      "desc": "The Minnesota Twins selected RP Kelly Austin in the Rule 5 draft.",
+      "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
       "player": {
-        "name": "Kelly Austin",
+        "name": "Daniel Keaney",
         "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
+        "teamShortName": "LAA",
+        "teamName": "Los Angeles Angels",
         "headshotUrl": "",
-        "scorerId": "06hhl",
+        "scorerId": "06mmq",
         "posIds": [
           "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "psrjxuf7mxh5cu5y",
-      "seq": 141643,
-      "desc": "The Minnesota Twins selected 1B Chris Meyers in the Rule 5 draft.",
-      "player": {
-        "name": "Chris Meyers",
-        "posShortNames": "LF,1B,RF",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "",
-        "scorerId": "05yd8",
-        "posIds": [
-          "009",
-          "002",
-          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1378,97 +1380,19 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10180",
-      "id": "io7fa6kpmxh5cwe6",
+      "teamId": "10200",
+      "id": "sg9a3qwzmxh5d0qp",
       "seq": 141643,
-      "desc": "The Philadelphia Phillies selected RP Danny Watson in the Rule 5 draft.",
+      "desc": "The Chicago Cubs selected C Connor Charping in the Rule 5 draft.",
       "player": {
-        "name": "Danny Watson",
-        "posShortNames": "RP",
-        "teamShortName": "PHI",
-        "teamName": "Philadelphia Phillies",
+        "name": "Connor Charping",
+        "posShortNames": "C",
+        "teamShortName": "CHC",
+        "teamName": "Chicago Cubs",
         "headshotUrl": "",
-        "scorerId": "06dpy",
+        "scorerId": "0669x",
         "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10060",
-      "id": "qw4gjl3omxh5d1g5",
-      "seq": 141643,
-      "desc": "The Chicago White Sox selected RP Juanmi Vasquez in the Rule 5 draft.",
-      "player": {
-        "name": "Juanmi Vasquez",
-        "posShortNames": "RP",
-        "teamShortName": "CHW",
-        "teamName": "Chicago White Sox",
-        "headshotUrl": "",
-        "scorerId": "075l8",
-        "posIds": [
-          "016"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10130",
-      "id": "s4p8vbpumxh5czpw",
-      "seq": 141643,
-      "desc": "The Seattle Mariners selected SS E.J. Exposito in the Rule 5 draft.",
-      "player": {
-        "name": "E.J. Exposito",
-        "posShortNames": "SS",
-        "teamShortName": "SEA",
-        "teamName": "Seattle Mariners",
-        "headshotUrl": "",
-        "scorerId": "066je",
-        "posIds": [
-          "005"
-        ],
-        "rookie": false,
-        "minorsEligible": false,
-        "icons": [
-          {
-            "tooltip": "Minor Leagues",
-            "typeId": "4"
-          }
-        ]
-      }
-    },
-    {
-      "displayDate": 1796922000000,
-      "teamId": "10121",
-      "id": "6i3hqjs2mxh5cvy2",
-      "seq": 141643,
-      "desc": "The  Athletics selected RP Gleiner Diaz in the Rule 5 draft.",
-      "player": {
-        "name": "Gleiner Diaz",
-        "posShortNames": "RP",
-        "teamShortName": "ATH",
-        "teamName": "Athletics",
-        "headshotUrl": "",
-        "scorerId": "06rs3",
-        "posIds": [
-          "016"
+          "001"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1493,6 +1417,32 @@
         "teamName": "Tampa Bay Rays",
         "headshotUrl": "",
         "scorerId": "06hpv",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10100",
+      "id": "25wf91knmxh5cyv3",
+      "seq": 141643,
+      "desc": "The Minnesota Twins selected RP Matt Pushard in the Rule 5 draft.",
+      "player": {
+        "name": "Matt Pushard",
+        "posShortNames": "RP",
+        "teamShortName": "MIN",
+        "teamName": "Minnesota Twins",
+        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0665x_96_1.png",
+        "scorerId": "0665x",
         "posIds": [
           "016"
         ],
@@ -1534,17 +1484,17 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10100",
-      "id": "25wf91knmxh5cyv3",
+      "teamId": "10060",
+      "id": "qw4gjl3omxh5d1g5",
       "seq": 141643,
-      "desc": "The Minnesota Twins selected RP Matt Pushard in the Rule 5 draft.",
+      "desc": "The Chicago White Sox selected RP Juanmi Vasquez in the Rule 5 draft.",
       "player": {
-        "name": "Matt Pushard",
+        "name": "Juanmi Vasquez",
         "posShortNames": "RP",
-        "teamShortName": "MIN",
-        "teamName": "Minnesota Twins",
-        "headshotUrl": "https://fantraximg.com/si/headshots/MLB/hs0665x_96_1.png",
-        "scorerId": "0665x",
+        "teamShortName": "CHW",
+        "teamName": "Chicago White Sox",
+        "headshotUrl": "",
+        "scorerId": "075l8",
         "posIds": [
           "016"
         ],
@@ -1560,19 +1510,71 @@
     },
     {
       "displayDate": 1796922000000,
-      "teamId": "10200",
-      "id": "wu79xyi7mxh5cvhj",
+      "teamId": "10180",
+      "id": "io7fa6kpmxh5cwe6",
       "seq": 141643,
-      "desc": "The Chicago Cubs selected RP Naoel Mejia in the Rule 5 draft.",
+      "desc": "The Philadelphia Phillies selected RP Danny Watson in the Rule 5 draft.",
       "player": {
-        "name": "Naoel Mejia",
+        "name": "Danny Watson",
         "posShortNames": "RP",
-        "teamShortName": "CHC",
-        "teamName": "Chicago Cubs",
+        "teamShortName": "PHI",
+        "teamName": "Philadelphia Phillies",
         "headshotUrl": "",
-        "scorerId": "06uls",
+        "scorerId": "06dpy",
         "posIds": [
           "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10121",
+      "id": "6i3hqjs2mxh5cvy2",
+      "seq": 141643,
+      "desc": "The  Athletics selected RP Gleiner Diaz in the Rule 5 draft.",
+      "player": {
+        "name": "Gleiner Diaz",
+        "posShortNames": "RP",
+        "teamShortName": "ATH",
+        "teamName": "Athletics",
+        "headshotUrl": "",
+        "scorerId": "06rs3",
+        "posIds": [
+          "016"
+        ],
+        "rookie": false,
+        "minorsEligible": false,
+        "icons": [
+          {
+            "tooltip": "Minor Leagues",
+            "typeId": "4"
+          }
+        ]
+      }
+    },
+    {
+      "displayDate": 1796922000000,
+      "teamId": "10130",
+      "id": "s4p8vbpumxh5czpw",
+      "seq": 141643,
+      "desc": "The Seattle Mariners selected SS E.J. Exposito in the Rule 5 draft.",
+      "player": {
+        "name": "E.J. Exposito",
+        "posShortNames": "SS",
+        "teamShortName": "SEA",
+        "teamName": "Seattle Mariners",
+        "headshotUrl": "",
+        "scorerId": "066je",
+        "posIds": [
+          "005"
         ],
         "rookie": false,
         "minorsEligible": false,
