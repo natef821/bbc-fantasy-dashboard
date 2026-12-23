@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T04:29:29.765813Z",
+  "lastUpdated": "2026-12-23T12:58:47.118130Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -22,13 +22,14 @@
       "desc": "The San Francisco Giants traded CF Evan Estevez to the New York Yankees.",
       "player": {
         "name": "Evan Estevez",
-        "posShortNames": "CF",
+        "posShortNames": "1B,RF",
         "teamShortName": "NYY",
         "teamName": "New York Yankees",
         "headshotUrl": "",
         "scorerId": "06kuk",
         "posIds": [
-          "010"
+          "002",
+          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -795,13 +796,14 @@
       "desc": "The San Francisco Giants traded CF Evan Estevez to the New York Yankees.",
       "player": {
         "name": "Evan Estevez",
-        "posShortNames": "CF",
+        "posShortNames": "1B,RF",
         "teamShortName": "NYY",
         "teamName": "New York Yankees",
         "headshotUrl": "",
         "scorerId": "06kuk",
         "posIds": [
-          "010"
+          "002",
+          "011"
         ],
         "rookie": false,
         "minorsEligible": false,
