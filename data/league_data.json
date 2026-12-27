@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T21:17:32.895578Z",
+  "lastUpdated": "2026-12-27T03:54:36.388871Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -301,12 +301,13 @@
       "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
       "player": {
         "name": "Jonathan Jimenez",
-        "posShortNames": "RP",
+        "posShortNames": "SP,RP",
         "teamShortName": "STL",
         "teamName": "St. Louis Cardinals",
         "headshotUrl": "",
         "scorerId": "0766d",
         "posIds": [
+          "015",
           "016"
         ],
         "rookie": false,
@@ -669,13 +670,13 @@
       "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
       "player": {
         "name": "Daniel Keaney",
-        "posShortNames": "RP",
+        "posShortNames": "SP",
         "teamShortName": "LAA",
         "teamName": "Los Angeles Angels",
         "headshotUrl": "",
         "scorerId": "06mmq",
         "posIds": [
-          "016"
+          "015"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1088,12 +1089,13 @@
       "desc": "The St. Louis Cardinals selected RP Jonathan Jimenez in the Rule 5 draft.",
       "player": {
         "name": "Jonathan Jimenez",
-        "posShortNames": "RP",
+        "posShortNames": "SP,RP",
         "teamShortName": "STL",
         "teamName": "St. Louis Cardinals",
         "headshotUrl": "",
         "scorerId": "0766d",
         "posIds": [
+          "015",
           "016"
         ],
         "rookie": false,
@@ -1456,13 +1458,13 @@
       "desc": "The Los Angeles Angels selected RP Dan Keaney in the Rule 5 draft.",
       "player": {
         "name": "Daniel Keaney",
-        "posShortNames": "RP",
+        "posShortNames": "SP",
         "teamShortName": "LAA",
         "teamName": "Los Angeles Angels",
         "headshotUrl": "",
         "scorerId": "06mmq",
         "posIds": [
-          "016"
+          "015"
         ],
         "rookie": false,
         "minorsEligible": false,
