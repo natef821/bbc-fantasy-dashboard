@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:11:39.058985Z",
+  "lastUpdated": "2026-12-31T04:44:22.009793Z",
   "leagueId": "n25i1grumg7kg722",
   "season": 2026,
   "standings": [],
@@ -261,6 +261,7 @@
         "minorsEligible": false,
         "icons": [
           {
+            "injuryStatus": "MLB_DL_7_DAY",
             "tooltip": "Injured List - 7-day IL - Hip",
             "typeId": "2"
           }
@@ -538,13 +539,13 @@
       "desc": "The Baltimore Orioles selected SP Ernesto Mercedes in the Rule 5 draft.",
       "player": {
         "name": "Ernesto Mercedes",
-        "posShortNames": "SP",
+        "posShortNames": "RP",
         "teamShortName": "BAL",
         "teamName": "Baltimore Orioles",
         "headshotUrl": "",
         "scorerId": "06kzd",
         "posIds": [
-          "015"
+          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
@@ -1049,6 +1050,7 @@
         "minorsEligible": false,
         "icons": [
           {
+            "injuryStatus": "MLB_DL_7_DAY",
             "tooltip": "Injured List - 7-day IL - Hip",
             "typeId": "2"
           }
@@ -1326,13 +1328,13 @@
       "desc": "The Baltimore Orioles selected SP Ernesto Mercedes in the Rule 5 draft.",
       "player": {
         "name": "Ernesto Mercedes",
-        "posShortNames": "SP",
+        "posShortNames": "RP",
         "teamShortName": "BAL",
         "teamName": "Baltimore Orioles",
         "headshotUrl": "",
         "scorerId": "06kzd",
         "posIds": [
-          "015"
+          "016"
         ],
         "rookie": false,
         "minorsEligible": false,
